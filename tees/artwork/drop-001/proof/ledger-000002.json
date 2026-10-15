@@ -1,0 +1,31 @@
+{
+  "minted_at": "2026-10-14T11:54:02.487Z",
+  "algorithm": "ES256",
+  "verified": true,
+  "kid": "d9m1kWpIZbyNVV3wrU7Bi1ZdlQWCqlzbMBH562ZBd9Y",
+  "ledger": {
+    "ledger": "LEDGER-000002",
+    "seat": "xnch-control",
+    "node": "machine-b/SM710",
+    "actor": "nexi",
+    "policy": "policy.v4.2.1",
+    "intent": "escalate.review",
+    "trigger": "low.confidence",
+    "signal": "selector.spread.below.threshold",
+    "path": "litellm.proxy>vllm.secondary>llama.cpp>rule-based",
+    "verdict": "ABSTAIN",
+    "state_version": 1189,
+    "immutable": true,
+    "ts": "2026-10-14T11:02:07Z"
+  },
+  "public_key_jwk": {
+    "kty": "EC",
+    "x": "20MBUtnrRkpbMLlvyx4EuKLMK5nTc5iPSmpJI0W22Q0",
+    "y": "fTQWRTt-PmYqJ0XFilfkLZVZh3mJnY79nKSCv1sjW6c",
+    "crv": "P-256"
+  },
+  "token": "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImQ5bTFrV3BJWmJ5TlZWM3dyVTdCaTFaZGxRV0NxbHpiTUJINTYyWkJkOVkiLCJpc3MiOiJ4bmNoL3ZlcmRpY3QiLCJhdWQiOiJuZXhpL2V4ZWN1dGlvbiIsImN0cmwiOiJ4bmNoLWNvbnRyb2w6ODAwMSIsImxvb3AiOiI2aCJ9.eyJsZWRnZXIiOiJMRURHRVItMDAwMDAyIiwic2VhdCI6InhuY2gtY29udHJvbCIsIm5vZGUiOiJtYWNoaW5lLWIvU003MTAiLCJhY3RvciI6Im5leGkiLCJwb2xpY3kiOiJwb2xpY3kudjQuMi4xIiwiaW50ZW50IjoiZXNjYWxhdGUucmV2aWV3IiwidHJpZ2dlciI6Imxvdy5jb25maWRlbmNlIiwic2lnbmFsIjoic2VsZWN0b3Iuc3ByZWFkLmJlbG93LnRocmVzaG9sZCIsInBhdGgiOiJsaXRlbGxtLnByb3h5PnZsbG0uc2Vjb25kYXJ5PmxsYW1hLmNwcD5ydWxlLWJhc2VkIiwidmVyZGljdCI6IkFCU1RBSU4iLCJzdGF0ZV92ZXJzaW9uIjoxMTg5LCJpbW11dGFibGUiOnRydWUsInRzIjoiMjAyNi0xMC0xNFQxMTowMjowN1oifQ.MEUCIQCbVEcFBqUlm9N_ohZfpPrDFYTG5JAQpmmGVNFkUtETCwIgKHHMSLbLfJDiP1ExTreBf1sowPG6biVod1HQJJh3wPU",
+  "truncated": "eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Im...",
+  "source": "LOCAL MINT \u2014 replace with a real ABSTAIN verdict",
+  "production_ready": false
+}
