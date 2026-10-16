@@ -73,12 +73,12 @@ function garment(cw, { seam } = {}) {
     `<path d="${bodyPath()}" fill="${cw.base}"/>`,
     `<path d="${collarPath()}" fill="${cw.shade}"/>`,
     // Construction lines: side seams and sleeve hems, so the garment reads as made.
-    `<g stroke="${ink}" stroke-width="1.1" fill="none" opacity="0.22">`,
+    `<g stroke="${ink}" stroke-width="1.1" fill="none" opacity="0.32">`,
     `<path d="${cuffPath(-1)}"/><path d="${cuffPath(1)}"/>`,
     `<path d="M ${-G.pit / 2 + 30} ${G.shoulder + 96} L ${-G.pit / 2 + 6} ${G.len}"/>`,
     `<path d="M ${G.pit / 2 - 30} ${G.shoulder + 96} L ${G.pit / 2 - 6} ${G.len}"/>`,
     `</g>`,
-    seam ? `<path d="${bodyPath()}" fill="none" stroke="${ink}" stroke-width="1.4" opacity="0.18"/>` : '',
+    `<path d="${bodyPath()}" fill="none" stroke="${ink}" stroke-width="1.4" opacity="0.34"/>`,
   ].join('\n')
 }
 

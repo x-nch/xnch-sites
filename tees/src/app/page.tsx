@@ -9,10 +9,57 @@ const NAV = [
 
 const SIZES = ['S', 'M', 'L', 'XL']
 
+// Drop 001 renders. Front is the resting image; back is the hover swap.
 const PRODUCTS = [
-  { id: '01', name: 'Heavyweight Tee', note: 'Undyed · blank' },
-  { id: '02', name: 'Heavyweight Tee', note: 'Black · blank' },
-  { id: '03', name: 'Heavyweight Tee', note: 'Bone · chest mark' },
+  {
+    id: '01',
+    name: 'Heavyweight Tee',
+    note: 'White · chest mark',
+    front: '/drop-001/card-front-white.png',
+    back: '/drop-001/card-back-white.png',
+    alt: 'Heavyweight Tee, white base, front — chest banner and sleeve mark',
+  },
+  {
+    id: '02',
+    name: 'Heavyweight Tee',
+    note: 'Beige · chest mark',
+    front: '/drop-001/card-front-beige.png',
+    back: '/drop-001/card-back-beige.png',
+    alt: 'Heavyweight Tee, beige base, front — chest banner and sleeve mark',
+  },
+  {
+    id: '03',
+    name: 'Heavyweight Tee',
+    note: 'Black · chest mark',
+    front: '/drop-001/card-front-black.png',
+    back: '/drop-001/card-back-black.png',
+    alt: 'Heavyweight Tee, black base, front — chest banner and sleeve mark',
+  },
+]
+
+// Lookbook. Detail crops carry the chest banner and sleeve mark at reading
+// distance; the full-back render is the campaign frame.
+const LOOKS = [
+  {
+    src: '/drop-001/detail-white.png',
+    note: 'White · chest + sleeve',
+    alt: 'Detail of the chest banner and sleeve mark on the white base',
+  },
+  {
+    src: '/drop-001/card-back-black.png',
+    note: 'Black · full back',
+    alt: 'Heavyweight Tee, black base, back — control plane spec sheet ending in ABSTAIN',
+  },
+  {
+    src: '/drop-001/detail-beige.png',
+    note: 'Beige · chest + sleeve',
+    alt: 'Detail of the chest banner and sleeve mark on the beige base',
+  },
+  {
+    src: '/drop-001/detail-black.png',
+    note: 'Black · chest + sleeve',
+    alt: 'Detail of the chest banner and sleeve mark on the black base',
+  },
 ]
 
 const VALUES = [
@@ -108,10 +155,12 @@ export default function TeesPage() {
               </a>
             </div>
 
-            <div className="mt-16 grid-lines grid h-[320px] place-items-center border border-ink/10 md:h-[440px]">
-              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink/40">
-                Full-bleed campaign image — 21:9
-              </p>
+            <div className="mt-16 border border-ink/10 bg-paper-alt">
+              <img
+                src="/drop-001/hero-back.png"
+                alt="Heavyweight Tee, beige base, back — the control plane printed as a spec sheet, ending in ABSTAIN"
+                className="mx-auto block h-[320px] w-auto max-w-full object-contain md:h-[440px]"
+              />
             </div>
           </div>
         </section>
@@ -133,10 +182,18 @@ export default function TeesPage() {
             <div className="mt-14 grid gap-px sm:grid-cols-2 lg:grid-cols-3">
               {PRODUCTS.map((p) => (
                 <article key={p.id} className="panel group flex flex-col p-5 transition-colors hover:border-brand/50">
-                  <div className="grid-lines grid h-[260px] place-items-center border border-ink/10">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink/40">
-                      Product image — front
-                    </p>
+                  <div className="relative overflow-hidden border border-ink/10 bg-paper-alt">
+                    <img
+                      src={p.front}
+                      alt={p.alt}
+                      className="mx-auto block h-[260px] w-auto max-w-full object-contain transition-opacity duration-300 group-hover:opacity-0"
+                    />
+                    <img
+                      src={p.back}
+                      alt=""
+                      aria-hidden
+                      className="absolute inset-0 mx-auto block h-[260px] w-auto max-w-full object-contain opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                    />
                   </div>
 
                   <div className="mt-5 flex flex-1 flex-col">
@@ -211,18 +268,20 @@ export default function TeesPage() {
               On people, in daylight.
             </h2>
 
-            <div className="mt-12 grid gap-px sm:grid-cols-2 lg:grid-cols-4">
-              {[0, 1, 2, 3].map((i) => (
-                <div
-                  key={i}
-                  className="grid h-[300px] place-items-center border border-ink/10 bg-paper-alt2"
-                >
-                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-ink/35">
-                    Look {String(i + 1).padStart(2, '0')}
-                  </p>
-                </div>
-              ))}
-            </div>
+<div className="grid gap-px sm:grid-cols-2 lg:grid-cols-4">
+                {LOOKS.map((look, i) => (
+                  <figure key={look.src} className="border border-ink/10 bg-paper-alt">
+                    <img
+                      src={look.src}
+                      alt={look.alt}
+                      className="mx-auto block h-[300px] w-auto max-w-full object-contain"
+                    />
+                    <figcaption className="border-t border-ink/10 px-4 py-3 font-mono text-[10px] uppercase tracking-[0.14em] text-ink/45">
+                      Look {String(i + 1).padStart(2, '0')} — {look.note}
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
           </div>
         </section>
 
