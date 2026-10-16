@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92mm" height="40mm" viewBox="0 0 92 40" shape-rendering="geometricPrecision">
+<g font-family="'JetBrains Mono','Andale Mono','Menlo',monospace" fill="#172321">
+<text x="46" y="9" font-size="2.9" letter-spacing="0.7" fill="#d84e33" opacity="1" text-anchor="middle" font-weight="400">LEARNING LOOP SILENCE</text><line x1="8" y1="13" x2="84" y2="13" stroke="#172321" stroke-width="0.25"/><text x="46" y="22" font-size="8" letter-spacing="1.6" fill="#172321" opacity="0.9" text-anchor="middle" font-weight="400">> 7 H</text><text x="46" y="30" font-size="2.7" letter-spacing="0.2" fill="#172321" opacity="0.55" text-anchor="middle" font-weight="400">pattern extractor silent</text><text x="46" y="36" font-size="2.7" letter-spacing="0.2" fill="#172321" opacity="0.55" text-anchor="middle" font-weight="400">raises an observation</text>
+</g>
+</svg>

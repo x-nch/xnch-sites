@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060mm" height="850mm" viewBox="0 0 1060 850" shape-rendering="geometricPrecision">
+<g font-family="'JetBrains Mono','Andale Mono','Menlo',monospace"><g transform="translate(530 70)">
+      <path d="M -81 30 C -95 8, -234 14, -254 60 L -470 256 L -386 328 L -230 156 L -254 700 L 254 700 L 230 156 L 386 328 L 470 256 L 254 60 C 234 14, 95 8, 81 30 Z" fill="#1b1b1b"/>
+<path d="M -83 26 C -95 85, 95 85, 83 26 C 65 40, -65 40, -83 26 Z" fill="#2e2e2e"/>
+<g stroke="#f3f0e8" stroke-width="1.1" fill="none" opacity="0.22">
+<path d="M -466 248 L -230 156"/><path d="M 466 248 L 230 156"/>
+<path d="M -230 156 L -254 700"/>
+<path d="M 230 156 L 254 700"/>
+</g>
+<path d="M -81 30 C -95 8, -234 14, -254 60 L -470 256 L -386 328 L -230 156 L -254 700 L 254 700 L 230 156 L 386 328 L 470 256 L 254 60 C 234 14, 95 8, 81 30 Z" fill="none" stroke="#f3f0e8" stroke-width="1.4" opacity="0.18"/>
+      <g transform="translate(-100 172) rotate(0)">
+
+<text x="100" y="12" font-size="3" letter-spacing="1" fill="#f3f0e8" opacity="0.45" text-anchor="middle" font-weight="400">MOST OF THE TIME</text><text x="100" y="32" font-size="7.5" letter-spacing="1.4" fill="#f3f0e8" opacity="0.85" text-anchor="middle" font-weight="400">NOTHING HAPPENS</text><line x1="24" y1="42" x2="176" y2="42" stroke="#d84e33" stroke-width="0.7"/><text x="100" y="56" font-size="3" letter-spacing="1" fill="#f3f0e8" opacity="0.45" text-anchor="middle" font-weight="400">AND THAT IS THE SYSTEM WORKING</text>
+</g>
+      <g transform="translate(326 172) rotate(-37) scale(-1 1)">
+
+<text x="46" y="9" font-size="2.9" letter-spacing="0.7" fill="#d84e33" opacity="1" text-anchor="middle" font-weight="400">LEARNING LOOP SILENCE</text><line x1="8" y1="13" x2="84" y2="13" stroke="#f3f0e8" stroke-width="0.25"/><text x="46" y="22" font-size="8" letter-spacing="1.6" fill="#f3f0e8" opacity="0.9" text-anchor="middle" font-weight="400">> 7 H</text><text x="46" y="30" font-size="2.7" letter-spacing="0.2" fill="#f3f0e8" opacity="0.55" text-anchor="middle" font-weight="400">pattern extractor silent</text><text x="46" y="36" font-size="2.7" letter-spacing="0.2" fill="#f3f0e8" opacity="0.55" text-anchor="middle" font-weight="400">raises an observation</text>
+</g>
+    </g></g>
+</svg>

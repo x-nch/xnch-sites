@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200mm" height="60mm" viewBox="0 0 200 60" shape-rendering="geometricPrecision">
+<g font-family="'JetBrains Mono','Andale Mono','Menlo',monospace" fill="#f3f0e8">
+<text x="100" y="12" font-size="3" letter-spacing="1" fill="#f3f0e8" opacity="0.45" text-anchor="middle" font-weight="400">MOST OF THE TIME</text><text x="100" y="32" font-size="7.5" letter-spacing="1.4" fill="#f3f0e8" opacity="0.85" text-anchor="middle" font-weight="400">NOTHING HAPPENS</text><line x1="24" y1="42" x2="176" y2="42" stroke="#d84e33" stroke-width="0.7"/><text x="100" y="56" font-size="3" letter-spacing="1" fill="#f3f0e8" opacity="0.45" text-anchor="middle" font-weight="400">AND THAT IS THE SYSTEM WORKING</text>
+</g>
+</svg>

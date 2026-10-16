@@ -6,11 +6,10 @@
 //
 // Every stage is published at x-nch.com/nexi. Nothing is invented.
 
+import { BRAND, INK, MONO } from '../palette.mjs'
+
 import { writeFileSync } from 'node:fs'
 
-const INK = '#172321'
-const BRAND = '#d84e33'
-const MONO = "'JetBrains Mono','Andale Mono','Menlo',monospace"
 
 const svg = (w, h, body) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}mm" height="${h}mm" viewBox="0 0 ${w} ${h}" shape-rendering="geometricPrecision">

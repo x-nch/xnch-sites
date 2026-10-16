@@ -9,20 +9,14 @@
 //   shoulder-to-hem 700 mm
 //   neck drop        85 mm
 
+import { COLOURWAYS, INK, MONO, PAPER } from '../palette.mjs'
+
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 
-const INK = '#172321'
-const PAPER = '#f3f0e8'
 const BRAND = '#d84e33'
-const MONO = "'JetBrains Mono','Andale Mono','Menlo',monospace"
 
 // Drop 001 colourways. Base colour is what the garment is dyed; print ink is
 // swapped for the black base where the dark ink would disappear.
-const COLOURWAYS = [
-  { id: 'undyed', label: 'Undyed', verdict: 'ABSTAIN', base: '#e9e6dd', shade: '#d9d5c9', print: INK },
-  { id: 'black', label: 'Black', verdict: 'BLOCK', base: '#1b1b1b', shade: '#2e2e2e', print: PAPER },
-  { id: 'bone', label: 'Bone', verdict: 'ALLOW', base: '#e6e0d2', shade: '#d5cebd', print: INK },
-]
 
 const svg = (w, h, body) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${w}mm" height="${h}mm" viewBox="0 0 ${w} ${h}" shape-rendering="geometricPrecision">

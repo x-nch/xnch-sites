@@ -3,6 +3,8 @@
 // Every <text> is set in monospace at explicit mm coordinates; for production
 // the type must be outlined by the prepress house (see README).
 
+import { BRAND, INK, MONO } from '../palette.mjs'
+
 import { readFileSync, writeFileSync } from 'node:fs'
 
 const A = JSON.parse(readFileSync(new URL('./proof/ledger-000001.json', import.meta.url)))
@@ -18,10 +20,7 @@ if (absent.length) {
   process.exit(1)
 }
 
-const INK = '#172321'
-const BRAND = '#d84e33'
 const PAPER = '#f3f0e8'
-const MONO = "'JetBrains Mono','Andale Mono','Menlo',monospace"
 const RULE = 0.5
 
 const svg = (w, h, body) =>
