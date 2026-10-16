@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92mm" height="40mm" viewBox="0 0 92 40" shape-rendering="geometricPrecision">
+<g font-family="'JetBrains Mono','Andale Mono','Menlo',monospace" fill="#172321">
+<text x="46" y="8" font-size="2.9" letter-spacing="0.9" fill="#172321" opacity="0.55" text-anchor="middle" font-weight="400">A HUMAN MAY SAY NO</text><line x1="8" y1="18" x2="42" y2="18" stroke="#172321" stroke-width="0.9"/><rect x="43" y="14" width="6" height="8" fill="#d84e33"/><line x1="50" y1="18" x2="84" y2="18" stroke="#172321" stroke-width="0.9"/><text x="46" y="30" font-size="8" letter-spacing="2.2" fill="#d84e33" opacity="1" text-anchor="middle" font-weight="400">VETO</text><text x="46" y="36" font-size="2.4" letter-spacing="0.2" fill="#172321" opacity="0.5" text-anchor="middle" font-weight="400">waits before anything external happens</text>
+</g>
+</svg>
