@@ -1,2 +1,5 @@
 .vercel
 .env*
+
+# AI reference images — off-brand, not used in the build
+Gemini_Generated_Image_*.png
