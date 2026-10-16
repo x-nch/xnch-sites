@@ -3,3 +3,8 @@
 
 # AI reference images — off-brand, not used in the build
 Gemini_Generated_Image_*.png
+
+# public/ is Next.js static assets — must be tracked even though a global
+# ignore rule matches the directory name.
+!public/
+!public/**
