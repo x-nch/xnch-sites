@@ -1,10 +1,15 @@
 import Link from 'next/link'
+import { offers } from '@/lib/offers'
+import { ServiceCard } from '@/components/ServiceCard'
 
 const NAV = [
   { label: 'Models', href: '/nexi' },
   { label: 'Architecture', href: '/architecture' },
   { label: 'Artifacts', href: '/xnch' },
   { label: 'Notes', href: '/perspectives' },
+  { label: 'About', href: '/about' },
+  { label: 'Projects', href: '/projects' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 const STATS = [
@@ -94,61 +99,33 @@ export default function HomePage() {
       <main>
         {/* ================= HERO ================= */}
         <section className="border-b border-ink/10">
-          <div className="mx-auto grid max-w-[1400px] gap-14 px-6 py-20 md:grid-cols-[1.15fr_0.85fr] md:px-10 md:py-28">
-            <div>
-              <p className="eyebrow mb-8">A project in orchestration systems</p>
-              <h1 className="display text-[clamp(2.75rem,7vw,5.5rem)]">
-                Make room <span className="display-accent">for a verdict</span>
-                <span className="display-accent">.</span>
-              </h1>
-              <p className="mt-8 max-w-xl text-[17px] leading-relaxed text-ink/70">
-                xnchSystems is an optional attempt at governed autonomy: an agent that can
-                perceive, remember, decide, and act — without presenting that judgement is free.
-              </p>
-              <div className="mt-10 flex flex-wrap gap-3">
-                <Link href="/architecture" className="btn-brand">
-                  See the architecture <span aria-hidden>→</span>
-                </Link>
-                <Link href="/nexi" className="btn-ghost">
-                  Read the chains
-                </Link>
-              </div>
-            </div>
-
-            {/* Verdict dial */}
-            <div className="flex flex-col justify-center">
-              <div className="relative mx-auto aspect-square w-full max-w-[380px]">
-                <div className="absolute inset-0 rounded-full border border-ink/15" />
-                <div className="absolute inset-6 rounded-full border border-dashed border-ink/20" />
-                <div className="absolute inset-0 grid place-items-center">
-                  <div className="grid h-20 w-20 place-items-center rounded-full border border-brand bg-brand/5">
-                    <div className="grid h-9 w-9 place-items-center rounded-full border border-ink/25">
-                      <span className="h-2 w-2 rounded-full bg-brand" />
-                    </div>
-                  </div>
-                </div>
-                <span className="absolute left-1/2 top-0 -translate-x-1/2 -translate-y-1/2 bg-paper px-2 font-mono text-[9px] uppercase tracking-[0.14em] text-ink/50">
-                  allow · block · abstain
-                </span>
-              </div>
-              <p className="mx-auto mt-8 max-w-[380px] border border-ink/15 p-4 text-right font-mono text-[10px] uppercase leading-relaxed tracking-[0.1em] text-ink/60">
-                A model — or ten thousand of them — deciding whether an act is worth taking.
-                If it is not, we do not have to guess.
-              </p>
+          <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
+            <p className="eyebrow mb-8">AI Infrastructure Setup</p>
+            <h1 className="display text-[clamp(2.75rem,7vw,5.5rem)]">
+              AI Infrastructure Setup
+            </h1>
+            <p className="mt-8 max-w-xl text-[17px] leading-relaxed text-ink/70">
+              Production-ready AI/ML and platform infrastructure. RAG, MCP, Agentic, K8s, Cloud.
+              Starts from ₹25,000.
+            </p>
+            <div className="mt-12 flex flex-col sm:flex-row gap-4">
+              <Link href="/services/ai-infra-setup" className="btn-brand flex-1 sm:flex-none text-center">
+                AI / ML Infra
+              </Link>
+              <Link href="/services/infra-platform" className="btn-ghost flex-1 sm:flex-none text-center">
+                Platform / Infra
+              </Link>
             </div>
           </div>
 
-          {/* Stat row */}
+          {/* Service cards */}
           <div className="border-t border-ink/10">
-            <div className="mx-auto grid max-w-[1400px] gap-px md:grid-cols-3">
-              {STATS.map((s) => (
-                <div key={s.n} className="px-6 py-8 md:px-10">
-                  <div className="display text-4xl text-brand">{s.n}</div>
-                  <p className="mt-2 font-mono text-[10px] uppercase leading-relaxed tracking-[0.1em] text-ink/55">
-                    {s.label}
-                  </p>
-                </div>
-              ))}
+            <div className="mx-auto max-w-[1400px] px-6 md:px-10">
+              <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                {offers.filter((o) => o.category !== 'Course').map((o) => (
+                  <ServiceCard key={o.id} offer={o} />
+                ))}
+              </div>
             </div>
           </div>
         </section>
