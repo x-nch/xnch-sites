@@ -7,15 +7,6 @@ const NAV = [
   { label: 'Architecture', href: '/architecture' },
   { label: 'Artifacts', href: '/xnch' },
   { label: 'Notes', href: '/perspectives' },
-  { label: 'About', href: '/about' },
-  { label: 'Projects', href: '/projects' },
-  { label: 'Contact', href: '/contact' },
-]
-
-const STATS = [
-  { n: '02', label: 'Owned control planes on internal infrastructure' },
-  { n: '01', label: 'Binding, non-bypassable evaluation for every action' },
-  { n: '∞', label: 'Human veto — the decision ledger is append-only' },
 ]
 
 const NODES = [
