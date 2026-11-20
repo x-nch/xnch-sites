@@ -7,6 +7,10 @@ const NAV = [
   { label: 'Architecture', href: '/architecture' },
   { label: 'Artifacts', href: '/xnch' },
   { label: 'Notes', href: '/perspectives' },
+  { label: 'AI Infra Setup', href: '/services/ai-infra-setup' },
+  { label: 'Platform / Infra', href: '/services/infra-platform' },
+  { label: 'Courses', href: '/courses' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 const NODES = [
