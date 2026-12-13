@@ -1,199 +1,151 @@
 import Link from 'next/link'
-import Navigation from '@/components/Navigation'
-import Footer from '@/components/Footer'
+import SiteHeader from '@/components/site/SiteHeader'
+import SiteFooter from '@/components/site/SiteFooter'
 
 export default function AIWithoutIllusionsPage() {
   return (
-    <div className="min-h-screen bg-white">
-      <Navigation />
-      
+    <div className="min-h-screen bg-paper text-ink">
+      <SiteHeader />
+
       <main>
-        {/* Hero Section */}
-        <section className="section-padding">
-          <div className="container-architectural text-center">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-light tracking-tight mb-12 text-balance">
-              AI Without Illusions
-            </h1>
-            <p className="text-lg md:text-xl lg:text-2xl text-gray-600 leading-relaxed max-w-3xl mx-auto text-premium">
-              A small-group strategy session for leaders who need to navigate artificial intelligence with clarity, not hype.
-            </p>
-          </div>
-        </section>
-
-        {/* What This Is */}
-        <section className="section-padding bg-gray-25">
-          <div className="container-architectural">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-16 text-center">
-              What this is
-            </h2>
-            <div className="max-w-3xl mx-auto">
-              <p className="text-lg md:text-xl text-premium mb-8">
-                This is not a webinar. It is not an online course. It is a carefully facilitated strategy session for maximum eight participants, designed to cut through the noise and develop a grounded approach to artificial intelligence.
-              </p>
-              <p className="text-lg md:text-xl text-premium">
-                Over three hours, we will examine your organization's relationship to AI through the lens of behavioral intelligence, long-term thinking, and human alignment. The goal is not to sell you AI solutions, but to help you build the mental models needed to make thoughtful decisions in a rapidly changing landscape.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* What We Will Explore */}
-        <section className="section-padding">
-          <div className="container-architectural">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-16 text-center">
-              What we will explore
-            </h2>
-            <div className="max-w-3xl mx-auto space-y-12">
+        <section className="border-b border-ink/10">
+          <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
+            <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
               <div>
-                <h3 className="text-xl md:text-2xl font-light tracking-tight mb-4">The intelligence timeline</h3>
-                <p className="text-lg text-premium">
-                  Understanding where we are, what comes next, and how to position your organization for different scenarios without overreacting to current capabilities.
+                <p className="eyebrow mb-8">AI Without Illusions</p>
+                <h1 className="display text-[clamp(2.75rem,7vw,5.5rem)]">
+                  AI Without Illusions
+                </h1>
+                <p className="mt-8 max-w-xl text-[17px] leading-relaxed text-ink/70">
+                  A small-group strategy session for leaders who need to navigate artificial
+                  intelligence with clarity, not hype.
                 </p>
               </div>
-              
-              <div>
-                <h3 className="text-xl md:text-2xl font-light tracking-tight mb-4">Behavioral alignment</h3>
-                <p className="text-lg text-premium">
-                  Moving beyond capability questions to ask: How should intelligent systems behave? What does responsible integration look like in your context?
-                </p>
-              </div>
-              
-              <div>
-                <h3 className="text-xl md:text-2xl font-light tracking-tight mb-4">Strategic patience</h3>
-                <p className="text-lg text-premium">
-                  Identifying where to move quickly, where to wait, and how to build systems that remain valuable as artificial intelligence evolves.
-                </p>
-              </div>
-              
-              <div>
-                <h3 className="text-xl md:text-2xl font-light tracking-tight mb-4">Human capability enhancement</h3>
-                <p className="text-lg text-premium">
-                  Designing approaches that deepen human judgment rather than replace it, ensuring your teams become more valuable as AI advances.
+              <div className="self-start">
+                <p className="max-w-md text-[15px] leading-relaxed text-ink/70">
+                  Three hours, maximum eight participants. No recordings. A strategic framework,
+                  not a checklist.
                 </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Who This Is For */}
-        <section className="section-padding bg-gray-25">
-          <div className="container-architectural">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-16 text-center">
-              Who this is for
-            </h2>
-            <div className="max-w-3xl mx-auto">
-              <p className="text-lg md:text-xl text-premium mb-12">
-                This session is designed for senior leaders who make strategic decisions about technology adoption and organizational direction. Participants typically include:
-              </p>
-              
-              <div className="space-y-8">
-                <div className="flex items-start space-x-4">
-                  <div className="w-px h-6 bg-gray-400 mt-2"></div>
-                  <div>
-                    <h3 className="text-lg font-light tracking-tight mb-2">CEOs and founders</h3>
-                    <p className="text-premium">Who need to understand AI's strategic implications without getting lost in technical details</p>
+        <section className="border-b border-ink/10 bg-paper-alt">
+          <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
+            <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
+              <div>
+                <p className="eyebrow mb-6">What This Is</p>
+                <h2 className="display text-[clamp(2rem,4vw,3rem)]">
+                  Not a Webinar
+                </h2>
+                <p className="max-w-md text-[15px] leading-relaxed text-ink/70">
+                  Not an online course. A carefully facilitated strategy session for maximum
+                  eight participants, designed to cut through the noise and develop a grounded
+                  approach to artificial intelligence.
+                </p>
+              </div>
+              <div className="space-y-6">
+                {[
+                  ['The intelligence timeline', 'Understanding where we are, what comes next, and how to position your organization for different scenarios.'],
+                  ['Behavioral alignment', 'Moving beyond capability questions to ask: How should intelligent systems behave?'],
+                  ['Strategic patience', 'Identifying where to move quickly, where to wait, and how to build systems that remain valuable as AI evolves.'],
+                  ['Human capability enhancement', 'Designing approaches that deepen human judgment rather than replace it.'],
+                ].map(([title, desc]) => (
+                  <div key={title} className="border border-ink/12 p-5">
+                    <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/50 mb-2">{title}</p>
+                    <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/40">{desc}</p>
                   </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="border-b border-ink/10">
+          <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
+            <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
+              <div>
+                <p className="eyebrow mb-6">Format</p>
+                <h2 className="display text-[clamp(2rem,4vw,3rem)]">
+                  Three Hours
+                </h2>
+                <p className="max-w-md text-[15px] leading-relaxed text-ink/70">
+                  Focused, intensive discussion with maximum eight participants.
+                </p>
+              </div>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <div className="border border-ink/12 p-5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/50 mb-2">Duration</p>
+                  <p className="mt-1 text-[13px] text-ink/70">3 hours</p>
+                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/40">Focused, intensive discussion</p>
                 </div>
-                
-                <div className="flex items-start space-x-4">
-                  <div className="w-px h-6 bg-gray-400 mt-2"></div>
-                  <div>
-                    <h3 className="text-lg font-light tracking-tight mb-2">CTOs and technology leaders</h3>
-                    <p className="text-premium">Who are responsible for building long-term technical strategies in an uncertain environment</p>
-                  </div>
+                <div className="border border-ink/12 p-5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/50 mb-2">Participants</p>
+                  <p className="mt-1 text-[13px] text-ink/70">Max 8</p>
+                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/40">Ensuring meaningful engagement</p>
                 </div>
-                
-                <div className="flex items-start space-x-4">
-                  <div className="w-px h-6 bg-gray-400 mt-2"></div>
-                  <div>
-                    <h3 className="text-lg font-light tracking-tight mb-2">Executives in strategy, operations, or innovation</h3>
-                    <p className="text-premium">Who must guide their organizations through fundamental shifts in how work gets done</p>
-                  </div>
+                <div className="border border-ink/12 p-5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/50 mb-2">Format</p>
+                  <p className="mt-1 text-[13px] text-ink/70">Live session</p>
+                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/40">No recordings — open conversation</p>
+                </div>
+                <div className="border border-ink/12 p-5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-ink/50 mb-2">Outcome</p>
+                  <p className="mt-1 text-[13px] text-ink/70">Strategic framework</p>
+                  <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/40">A mental model, not a checklist</p>
                 </div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Format */}
-        <section className="section-padding">
-          <div className="container-architectural">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-16 text-center">
-              Format
-            </h2>
-            <div className="max-w-3xl mx-auto space-y-12">
-              <div className="text-center space-y-4">
-                <div className="text-4xl font-light tracking-tight text-gray-400">3 hours</div>
-                <p className="text-lg text-premium">Focused, intensive discussion</p>
+        <section className="border-b border-ink/10 bg-paper-alt2">
+          <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
+            <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
+              <div>
+                <p className="eyebrow mb-6">Investment</p>
+                <h2 className="display text-[clamp(2rem,4vw,3rem)]">
+                  $12,000
+                </h2>
+                <p className="max-w-md text-[15px] leading-relaxed text-ink/70">
+                  Per participant. Includes the three-hour session, preparatory materials,
+                  and post-session strategic summary.
+                </p>
               </div>
-              
-              <div className="text-center space-y-4">
-                <div className="text-4xl font-light tracking-tight text-gray-400">Maximum 8 participants</div>
-                <p className="text-lg text-premium">Ensuring meaningful engagement</p>
-              </div>
-              
-              <div className="text-center space-y-4">
-                <div className="text-4xl font-light tracking-tight text-gray-400">Live session</div>
-                <p className="text-lg text-premium">No recordings — this creates a space for open conversation</p>
-              </div>
-              
-              <div className="text-center space-y-4">
-                <div className="text-4xl font-light tracking-tight text-gray-400">Strategic framework</div>
-                <p className="text-lg text-premium">You leave with a mental model, not a checklist</p>
+              <div className="text-right">
+                <p className="font-mono text-[24px] text-ink text-mono mt-8">$12,000</p>
+                <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-ink/40 mt-2">per participant</p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Pricing */}
-        <section className="section-padding bg-gray-25">
-          <div className="container-architectural">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-16 text-center">
-              Investment
-            </h2>
-            <div className="max-w-3xl mx-auto text-center space-y-8">
-              <div className="space-y-4">
-                <div className="text-5xl md:text-6xl font-light tracking-tight">$12,000</div>
-                <p className="text-lg text-premium">per participant</p>
+        <section className="border-b border-ink/10 bg-ink text-paper">
+          <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
+            <div className="text-center">
+              <p className="eyebrow mb-6">Apply</p>
+              <h2 className="display text-[clamp(2rem,4vw,3rem)]">
+                Apply for the Next Session
+              </h2>
+              <p className="mt-8 max-w-xl text-[17px] leading-relaxed text-paper/80">
+                Spaces are limited to ensure quality of discussion. We carefully select participants
+                to create a diverse, high-caliber group.
+              </p>
+              <div className="mt-10 flex flex-wrap gap-3 justify-center">
+                <Link href="https://calendly.com/xnch/ai-without-illusions" target="_blank" rel="noopener noreferrer" className="btn-brand">
+                  Schedule a conversation <span aria-hidden>→</span>
+                </Link>
+                <a href="mailto:sessions@xnch.ai" className="btn-ghost">
+                  Email sessions@xnch.ai
+                </a>
               </div>
-              
-              <p className="text-premium">
-                This includes the three-hour session, preparatory materials, and post-session strategic summary. 
-                Participants also receive priority access to XNCH's research and perspectives on behavioral intelligence.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* CTA */}
-        <section className="section-padding bg-gray-900 text-white">
-          <div className="container-architectural text-center">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-12">
-              Apply for the next session
-            </h2>
-            <p className="text-lg md:text-xl leading-relaxed mb-16 max-w-3xl mx-auto opacity-90">
-              Spaces are limited to ensure quality of discussion. We carefully select participants to create a diverse, high-caliber group.
-            </p>
-            
-            <div className="space-y-6">
-              <Link 
-                href="https://calendly.com/xnch/ai-without-illusions"
-                className="inline-flex items-center bg-white text-gray-900 px-8 py-4 text-sm font-light tracking-wide hover:bg-gray-100 transition-colors duration-200"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Schedule a conversation →
-              </Link>
-              
-              <p className="text-sm opacity-75">
-                Or email <a href="mailto:sessions@xnch.ai" className="underline">sessions@xnch.ai</a> for more information
-              </p>
             </div>
           </div>
         </section>
       </main>
-      
-      <Footer />
+
+      <SiteFooter />
     </div>
   )
 }

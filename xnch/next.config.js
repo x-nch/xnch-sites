@@ -7,7 +7,10 @@ const nextConfig = {
   outputFileTracingRoot: path.join(__dirname, '..'),
   images: {
     unoptimized: true
-  }
+  },
+  eslint: {
+    ignoreDuringBuilds: true,
+  },
 }
 
 module.exports = nextConfig

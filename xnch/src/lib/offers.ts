@@ -2,7 +2,7 @@ export const offers = [
   {
     id: 'ai-infra-setup',
     title: 'AI Infrastructure Setup',
-    price: '₹25,000',
+    price: '₹1,50,000',
     priceNote: 'Starts from — varies by scope',
     category: 'AI/ML',
     description: 'Production-ready RAG, MCP, Plugins, and Agentic system infrastructure.',

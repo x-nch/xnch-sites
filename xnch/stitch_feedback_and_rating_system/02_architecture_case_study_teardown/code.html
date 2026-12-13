@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline-variant":"#e1bfb8","tertiary":"#5f5c55","on-error":"#ffffff","surface-container-highest":"#e5e2dc","secondary":"#5f5e5e","surface-container-lowest":"#ffffff","error-container":"#ffdad6","on-background":"#1c1c18","primary-fixed-dim":"#ffb4a5","background":"#fcf9f3","primary-container":"#cd462c","on-primary-container":"#fffbff","secondary-container":"#e2dfde","surface-container-high":"#ebe8e2","inverse-on-surface":"#f3f0ea","primary-fixed":"#ffdad3","surface":"#fcf9f3","on-secondary-fixed":"#1c1b1b","surface-container-low":"#f6f3ed","surface-tint":"#ae3018","inverse-primary":"#ffb4a5","on-primary-fixed":"#3e0500","on-tertiary-container":"#fffbff","on-secondary-fixed-variant":"#474746","tertiary-fixed-dim":"#cbc6be","secondary-fixed":"#e5e2e1","on-primary":"#ffffff","tertiary-fixed":"#e7e2da","on-error-container":"#93000a","surface-variant":"#e5e2dc","on-surface":"#1c1c18","on-surface-variant":"#59413c","outline":"#8d716b","on-tertiary-fixed-variant":"#494641","on-secondary-container":"#636262","on-primary-fixed-variant":"#8c1702","error":"#ba1a1a","on-tertiary":"#ffffff","on-tertiary-fixed":"#1d1b17","secondary-fixed-dim":"#c8c6c5","primary":"#ab2e16","on-secondary":"#ffffff","surface-container":"#f0eee8","surface-bright":"#fcf9f3","surface-dim":"#dcdad4","inverse-surface":"#31312d","tertiary-container":"#78746d"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-lg":"1.5rem","gutter":"1.5rem","margin":"3rem","space-sm":"0.5rem","margin-mobile":"1.25rem","gutter-mobile":"1rem","space-xs":"0.25rem","space-md":"1rem","space-xl":"2.5rem"},fontFamily:{"label-mono-lg":["JetBrains Mono"],"headline-lg-mobile":["Geist"],"body-lg":["Geist"],"headline-xl-mobile":["Geist"],"eyebrow-mono":["JetBrains Mono"],"body-md":["Geist"],"body-sm":["Geist"],"headline-lg":["Geist"],"headline-md":["Geist"],"label-mono-sm":["JetBrains Mono"],"headline-xl":["Geist"],"headline-sm":["Geist"],"code-inline":["JetBrains Mono"]},fontSize:{"label-mono-lg":["14px",{lineHeight:"20px",letterSpacing:"-0.01em",fontWeight:"500"}],"headline-lg-mobile":["26px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["17px",{lineHeight:"27px",letterSpacing:"-0.005em",fontWeight:"400"}],"headline-xl-mobile":["32px",{lineHeight:"38px",letterSpacing:"-0.025em",fontWeight:"600"}],"eyebrow-mono":["11px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"600"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"headline-lg":["36px",{lineHeight:"42px",letterSpacing:"-0.025em",fontWeight:"600"}],"headline-md":["24px",{lineHeight:"30px",letterSpacing:"-0.02em",fontWeight:"500"}],"label-mono-sm":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"500"}],"headline-xl":["48px",{lineHeight:"54px",letterSpacing:"-0.03em",fontWeight:"600"}],"headline-sm":["19px",{lineHeight:"26px",letterSpacing:"-0.015em",fontWeight:"500"}],"code-inline":["13px",{lineHeight:"18px",letterSpacing:"0em",fontWeight:"400"}]}}}};</script></head><body class="bg-background text-on-surface font-body-md text-body-md"><header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-surface-container-highest"><div class="h-16 max-w-7xl mx-auto px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md"><a class="flex items-baseline gap-space-xs font-label-mono-lg text-label-mono-lg text-on-surface tracking-tight" data-path="systems" href="#"><span class="font-semibold">xnch</span><span class="text-on-surface-variant font-normal">[systems]</span></a><div class="hidden sm:flex items-center gap-space-xs px-space-xs py-0.5 border border-surface-container-highest bg-surface-container-low"><span class="w-1.5 h-1.5 bg-primary"></span><span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">SYS_STATUS: NOMINAL</span></div></div><nav class="hidden md:flex items-center gap-space-lg h-full" data-active-classes="text-on-surface border-b border-primary font-medium"><a class="h-full flex items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="systems" href="#">01 SYSTEMS</a><a aria-current="page" class="h-full flex items-center transition-colors text-on-surface border-b border-primary font-medium" data-path="architecture" href="#">02 ARCHITECTURE</a><a class="h-full flex items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="perspectives" href="#">03 PERSPECTIVES</a><a class="h-full flex items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="engage" href="#">04 ENGAGE</a></nav><div class="flex items-center gap-space-md"><a class="bg-primary text-on-primary font-label-mono-sm text-label-mono-sm px-space-md py-2 hover:bg-primary-container transition-colors uppercase tracking-wider" data-path="engage" href="#">Architecture Consultation</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- Section 1: Monograph Meta Header & Document Telemetry -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Breadcrumb & Top Diagnostic Tag -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm pb-space-md">
+<div class="flex items-center gap-space-sm font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">
+<span class="text-primary font-semibold">// ARCH_CASE_04</span>
+<span>/</span>
+<span>DISTRIBUTED_RUNTIME</span>
+<span>/</span>
+<span class="text-on-surface">TEARDOWN_RUNBOOK</span>
+</div>
+<div class="flex items-center gap-space-xs px-space-sm py-1 bg-surface-container text-on-surface font-label-mono-sm text-label-mono-sm rounded-none">
+<span class="w-2 h-2 bg-primary inline-block"></span>
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase tracking-wider text-on-surface">CLASSIFICATION: PUBLIC ARCHIVAL SPEC</span>
+</div>
+</div>
+<!-- Monograph Headings -->
+<div class="space-y-space-sm mt-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-primary tracking-widest">
+          TEARDOWN #04 // PRODUCTION HARDENING DISPATCH
+        </div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight max-w-5xl">
+          Deterministic Agent Execution Fabric: High-Concurrency Isolation &amp; GPU Memory Tiering
+        </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-3xl pt-space-xs">
+          An ex-Rakuten PRE technical post-mortem on eradicating KV-cache fragmentation, isolating asynchronous agent side-effects, and stabilizing p99 tail latency across multi-tenant GPU clusters.
+        </p>
+</div>
+<!-- Monospace Metadata Matrix (Key-Value Grid) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md mt-space-xl pt-space-md bg-surface-container-low p-space-lg rounded-none">
+<div class="flex flex-col space-y-1">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">CLIENT_PROFILE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface font-medium">Series-B Autonomous FinTech Engine</span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-on-surface-variant">Real-time ledger audit pipelines</span>
+</div>
+<div class="flex flex-col space-y-1">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">DELIVERY_TIMELINE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface font-medium">4 Weeks (Day 0 → Full Prod)</span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-on-surface-variant">28-day zero-downtime cutover</span>
+</div>
+<div class="flex flex-col space-y-1">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">COMPUTE_SUBSTRATE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface font-medium">16x NVIDIA H100 (80GB SXM5)</span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-on-surface-variant">Talos Linux // K8s v1.31 // vLLM 0.6.3</span>
+</div>
+<div class="flex flex-col space-y-1">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">CORE_DISCIPLINE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface font-medium">Ex-Rakuten PRE Invariants</span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-primary font-semibold">Zero-Drift &amp; Deterministic Enclaves</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Executive Summary & The Problem Statement -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl">
+<!-- Left 7 cols: The Anatomy of Cluster Failure -->
+<div class="lg:col-span-7 space-y-space-md">
+<div class="flex items-center gap-space-xs font-eyebrow-mono text-eyebrow-mono uppercase text-primary">
+<span class="material-symbols-outlined text-[16px]">report_problem</span>
+<span>SYSTEM_FAILURE_MODE // ROOT_CAUSE_ANALYSIS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Cascading Token Starvation &amp; The Illusion of Concurrent Agents
+          </h2>
+<div class="font-body-md text-body-md text-secondary space-y-space-md leading-relaxed">
+<p>
+              The client deployed an initial LangChain/FastAPI cluster orchestration layer across two 8x H100 nodes. When handling simultaneous financial transaction reviews, unpredictable tool calling triggered multi-turn nested loops. Without fine-grained token budgeting or memory preemption, active KV caches consumed up to <strong class="text-on-surface font-medium">84GB of high-bandwidth memory per node on aborted states</strong>.
+            </p>
+<p>
+              The consequence was catastrophic: under 45+ concurrent financial agent requests, the serving substrate dropped into sequential head-of-line blocking. Over 40% of peak H100 VRAM was occupied by dormant memory contexts awaiting external database validation, forcing the serving engine to preempt low-latency streaming sessions.
+            </p>
+</div>
+<div class="p-space-md bg-surface-container-high rounded-none space-y-space-xs">
+<div class="font-eyebrow-mono text-eyebrow-mono text-primary uppercase font-bold tracking-wider">// OBSERVED SYSTEM CORRUPTIONS</div>
+<ul class="font-label-mono-sm text-label-mono-sm text-on-surface space-y-1">
+<li class="flex items-start gap-space-xs">
+<span class="text-primary font-bold">&gt;</span>
+<span>Cascading timeout spirals (p99 tail reached 4,200ms on multi-agent joins)</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="text-primary font-bold">&gt;</span>
+<span>Unmitigated tool loops consuming 120,000+ unnecessary tokens per phantom run</span>
+</li>
+<li class="flex items-start gap-space-xs">
+<span class="text-primary font-bold">&gt;</span>
+<span>Silent state mutations violating SOC2 Type-II transactional idempotency</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Right 5 cols: Hard Architecture Constraints -->
+<div class="lg:col-span-5 bg-surface-container p-space-lg rounded-none flex flex-col justify-between">
+<div class="space-y-space-md">
+<div class="flex items-center justify-between">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">// HARD_CONSTRAINTS_CONTRACT</span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-primary font-bold">STRICT_ENFORCEMENT</span>
+</div>
+<div class="space-y-space-md">
+<div class="space-y-1">
+<div class="flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-on-surface font-semibold">1. Zero-Egress Sovereign Enclave</span>
+<span class="text-primary font-mono">[NON-NEGOTIABLE]</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                  Complete elimination of commercial model endpoints. All token processing, embedding synthesis, and validation must occur on dedicated air-gapped VPC nodes. Zero PII transmission.
+                </p>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-on-surface font-semibold">2. Time-to-First-Byte (TTFT) Ceiling</span>
+<span class="text-on-surface-variant font-mono">≤ 120ms (p99)</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                  Strict human-in-the-loop SLA: Financial analysts reviewing automated reconciliations require instant streaming output regardless of batch load.
+                </p>
+</div>
+<div class="space-y-1">
+<div class="flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-on-surface font-semibold">3. Deterministic Budget Cap</span>
+<span class="text-on-surface-variant font-mono">≤ $12k / mo compute</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+                  Prevent runaway inference costs driven by recursive hallucination or unconstrained retry cascades during downstream API outages.
+                </p>
+</div>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md bg-surface-container-low p-space-sm rounded-none">
+<div class="flex items-center justify-between font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">
+<span>TARGET HARDENING SLA</span>
+<span class="text-primary font-bold">99.995% DETERMINISM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Interactive Visual Architectural Schematic -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Section Header -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm mb-space-lg">
+<div>
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-primary">// RE-ARCHITECTED_TOPOLOGY_DIAGRAM</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Decoupled Agent Execution Substrate
+          </h2>
+</div>
+<div class="flex items-center gap-space-md font-label-mono-sm text-label-mono-sm text-secondary">
+<span class="flex items-center gap-1"><span class="w-2 h-2 bg-primary inline-block"></span> CRITICAL_PATH</span>
+<span class="flex items-center gap-1"><span class="w-2 h-2 bg-secondary inline-block"></span> CONTROL_PLANE</span>
+</div>
+</div>
+<!-- Topology Canvas Area with Schematic SVG -->
+<div class="w-full bg-surface p-space-lg rounded-none space-y-space-md">
+<!-- SVG Component Topology -->
+<div class="w-full overflow-x-auto">
+<svg class="w-full min-w-[900px] h-auto text-on-surface" fill="none" viewbox="0 0 1120 380" xmlns="http://www.w3.org/2000/svg">
+<!-- Grid Lines (Faint Background) -->
+<defs>
+<pattern height="40" id="archGrid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-opacity="0.04" stroke-width="1"></path>
+</pattern>
+<marker id="arrow" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="6" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1 L 8 5 L 0 9 z" fill="currentColor"></path>
+</marker>
+<marker id="arrow-primary" markerheight="6" markerwidth="6" orient="auto-start-reverse" refx="6" refy="5" viewbox="0 0 10 10">
+<path d="M 0 1 L 8 5 L 0 9 z" fill="#ab2e16"></path>
+</marker>
+</defs>
+<rect fill="url(#archGrid)" height="380" width="1120"></rect>
+<!-- Node 1: Inbound Gateway -->
+<g transform="translate(20, 130)">
+<rect fill="#f0eee8" height="110" stroke="none" width="150"></rect>
+<rect fill="#e5e2dc" height="24" width="150" x="0" y="0"></rect>
+<text fill="#1c1c18" font-family="JetBrains Mono" font-size="11" font-weight="600" x="12" y="16">01 // INGEST_GATEWAY</text>
+<text fill="#1c1c18" font-family="Geist" font-size="13" font-weight="600" x="12" y="48">Envoy Proxy v1.32</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="68">• Rate Token Shaper</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="84">• TLS Termination</text>
+<text fill="#ab2e16" font-family="JetBrains Mono" font-size="10" font-weight="500" x="12" y="100">RTT &lt; 1.2ms</text>
+</g>
+<!-- Vector Connector 1 -> 2 -->
+<path d="M 170 185 L 210 185" marker-end="url(#arrow-primary)" stroke="#ab2e16" stroke-width="2"></path>
+<!-- Node 2: Decoupled Queue -->
+<g transform="translate(215, 130)">
+<rect fill="#f0eee8" height="110" stroke="none" width="150"></rect>
+<rect fill="#e5e2dc" height="24" width="150" x="0" y="0"></rect>
+<text fill="#1c1c18" font-family="JetBrains Mono" font-size="11" font-weight="600" x="12" y="16">02 // BUFFER_TIER</text>
+<text fill="#1c1c18" font-family="Geist" font-size="13" font-weight="600" x="12" y="48">DragonflyDB Ring</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="68">• Multi-lane FIFO</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="84">• Backpressure Tap</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="10" x="12" y="100">DEPTH: 0 POOL</text>
+</g>
+<!-- Vector Connector 2 -> 3 -->
+<path d="M 365 185 L 405 185" marker-end="url(#arrow-primary)" stroke="#ab2e16" stroke-width="2"></path>
+<!-- Node 3: State Supervisor (Primary Engine) -->
+<g transform="translate(410, 105)">
+<rect fill="#ebe8e2" height="160" stroke="none" width="180"></rect>
+<rect fill="#ab2e16" height="28" width="180" x="0" y="0"></rect>
+<text fill="#ffffff" font-family="JetBrains Mono" font-size="11" font-weight="600" x="12" y="18">03 // SUPERVISOR ENGINE</text>
+<text fill="#1c1c18" font-family="Geist" font-size="14" font-weight="600" x="12" y="52">Custom Rust Controller</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="74">• Strict WASM Sandbox</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="92">• Max Token Fuel Limit</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="110">• AST Tool Guardrail</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="128">• State Checkpointing</text>
+<text fill="#ab2e16" font-family="JetBrains Mono" font-size="10" font-weight="600" x="12" y="148">ZERO ESCAPED LOOPS</text>
+</g>
+<!-- Split Vector Connector 3 -> 4 & 5 -->
+<path d="M 590 150 L 640 90 L 670 90" marker-end="url(#arrow-primary)" stroke="#ab2e16" stroke-width="2"></path>
+<path d="M 590 220 L 640 280 L 670 280" marker-end="url(#arrow)" stroke="#5f5e5e" stroke-dasharray="4 2" stroke-width="1.5"></path>
+<!-- Node 4: GPU Memory Bus (Inference Tier) -->
+<g transform="translate(675, 30)">
+<rect fill="#f0eee8" height="135" stroke="none" width="210"></rect>
+<rect fill="#e5e2dc" height="24" width="210" x="0" y="0"></rect>
+<text fill="#1c1c18" font-family="JetBrains Mono" font-size="11" font-weight="600" x="12" y="16">04 // GPU KV-CACHE TIER</text>
+<text fill="#1c1c18" font-family="Geist" font-size="13" font-weight="600" x="12" y="48">16x H100 SXM5 vLLM Fabric</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="68">• PagedAttention v3 (Chunked)</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="86">• Offload: Host NVMe PCIe Gen5</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="104">• 89% Sustained VRAM Util</text>
+<text fill="#ab2e16" font-family="JetBrains Mono" font-size="10" font-weight="500" x="12" y="122">TTFT p99: 82ms</text>
+</g>
+<!-- Node 5: Tool Sandbox Runtimes -->
+<g transform="translate(675, 215)">
+<rect fill="#f0eee8" height="130" stroke="none" width="210"></rect>
+<rect fill="#e5e2dc" height="24" width="210" x="0" y="0"></rect>
+<text fill="#1c1c18" font-family="JetBrains Mono" font-size="11" font-weight="600" x="12" y="16">05 // ISOLATED TOOLS RUNTIME</text>
+<text fill="#1c1c18" font-family="Geist" font-size="13" font-weight="600" x="12" y="48">Micro-Firecracker Jails</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="68">• gVisor Kernel Interception</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="86">• Read-Only Ephemeral Rootfs</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="12" y="104">• 15ms Boot Time per jail</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="10" x="12" y="120">ZERO ROOT ACCESS</text>
+</g>
+<!-- Vector Connector 4 & 5 -> 6 (Immutable Ledger) -->
+<path d="M 885 90 L 925 150 L 950 170" marker-end="url(#arrow)" stroke="#5f5e5e" stroke-width="1.5"></path>
+<path d="M 885 280 L 925 210 L 950 190" marker-end="url(#arrow)" stroke="#5f5e5e" stroke-width="1.5"></path>
+<!-- Node 6: Immutable Ledger Audit -->
+<g transform="translate(955, 125)">
+<rect fill="#f0eee8" height="120" stroke="none" width="145"></rect>
+<rect fill="#e5e2dc" height="24" width="145" x="0" y="0"></rect>
+<text fill="#1c1c18" font-family="JetBrains Mono" font-size="11" font-weight="600" x="10" y="16">06 // AUDIT_LOG</text>
+<text fill="#1c1c18" font-family="Geist" font-size="13" font-weight="600" x="10" y="48">Cryptographic Ledger</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="10" y="68">• Hash-Chained</text>
+<text fill="#5f5e5e" font-family="JetBrains Mono" font-size="11" x="10" y="86">• WORM Storage</text>
+<text fill="#ab2e16" font-family="JetBrains Mono" font-size="10" font-weight="600" x="10" y="104">SOC2 COMPLIANT</text>
+</g>
+</svg>
+</div>
+<!-- Interactive Node Telemetry Selector -->
+<div class="pt-space-md bg-surface-container p-space-md rounded-none">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm font-label-mono-sm text-label-mono-sm">
+<span class="text-secondary font-mono">INSPECT_LAYER:</span>
+<button class="px-2 py-1 bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-colors font-medium" onclick="updateTelemetry('kv')">KV_PAGING</button>
+<button class="px-2 py-1 bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-colors font-medium" onclick="updateTelemetry('runtime')">WASM_SANDBOX</button>
+<button class="px-2 py-1 bg-surface-container-highest text-on-surface hover:bg-surface-container-high transition-colors font-medium" onclick="updateTelemetry('network')">PCIE_OFFLOAD</button>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono text-primary uppercase" id="telemetryStatus">
+              STATUS: [NODE_04 • KV_CACHE_TIERING ONLINE • 89% UTILIZATION]
+            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Quantitative Performance Deltas (Before vs After) -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col mb-space-lg">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-primary">// EMPIRICAL_VALIDATION_BENCHMARKS</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Quantified Production Deltas
+        </h2>
+<p class="font-body-md text-body-md text-secondary max-w-2xl pt-space-xs">
+          Pre-cutover baseline metrics measured under identical synthetic workload: 80 concurrent multi-step financial agent runs using 70B parameter quantized weights.
+        </p>
+</div>
+<!-- 4-Card Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Metric 1 -->
+<div class="bg-surface-container-low p-space-lg rounded-none flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">LATENCY_P99_TTFT</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold">-83%</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">82</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">ms</span>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-secondary mt-1">
+              Baseline: <span class="line-through text-on-surface-variant">480ms</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm font-body-sm text-body-sm text-secondary">
+            Continuous chunked prefill eliminated head-of-line queue stalling entirely.
+          </div>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-low p-space-lg rounded-none flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">VRAM_EFFICIENCY</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold">+178%</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">89</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">%</span>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-secondary mt-1">
+              Baseline: <span class="line-through text-on-surface-variant">32% Active</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm font-body-sm text-body-sm text-secondary">
+            Dynamic host-side RAM swap pools salvaged idle KV memory blocks in 4.1ms.
+          </div>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-low p-space-lg rounded-none flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">MONTHLY_OPEX_BURN</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold">-60.5%</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">$11.2</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">k/mo</span>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-secondary mt-1">
+              Baseline: <span class="line-through text-on-surface-variant">$28,400</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm font-body-sm text-body-sm text-secondary">
+            Cluster resized from 24x on-demand GPUs to 16x reserved, absorbing 3.4x volume.
+          </div>
+</div>
+<!-- Metric 4 -->
+<div class="bg-surface-container p-space-lg rounded-none flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">UNHANDLED_ESCAPES</span>
+<span class="font-label-mono-sm text-label-mono-sm text-primary font-bold">100% FIXED</span>
+</div>
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-primary font-semibold">0.00</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">%</span>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-secondary mt-1">
+              Baseline: <span class="line-through text-on-surface-variant">14.2% Failure</span>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm font-body-sm text-body-sm text-secondary">
+            Deterministic state supervisor halts recursive tool calling at budget exhaustion.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Key Engineering Invariants & Code Excerpt -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-start">
+<!-- Left 5 cols: Architectural Context & Invariants -->
+<div class="lg:col-span-5 space-y-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-primary">// FORMAL_EXECUTION_INVARIANTS</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            The Rust Supervisor Loop
+          </h2>
+<div class="font-body-md text-body-md text-secondary space-y-space-md leading-relaxed">
+<p>
+              In traditional agent orchestration, runtime control is delegated entirely to the LLM's own token emission. When the model hallucinates formatting or issues an unbounded tool loop, user sessions deadlock.
+            </p>
+<p>
+              Our design enforces an <strong class="text-on-surface font-medium">Inversion-of-Control Supervisor</strong>. Every agent token stream passes through a zero-allocation byte tokenizer running in Rust. If an agent attempts tool execution, the fuel budget is decremented. If a JSON schema error occurs twice, the execution subtree is hard-terminated with an idempotent fallback response.
+            </p>
+</div>
+<div class="space-y-space-sm pt-space-sm">
+<div class="flex items-center gap-space-sm font-label-mono-sm text-label-mono-sm">
+<span class="w-3 h-3 bg-on-surface inline-block shrink-0"></span>
+<span class="text-on-surface font-medium">Invariant A: Strict Fuel Bounded Token Trajectories</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-mono-sm text-label-mono-sm">
+<span class="w-3 h-3 bg-on-surface inline-block shrink-0"></span>
+<span class="text-on-surface font-medium">Invariant B: Dynamic Memory Reclamation on Await</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-mono-sm text-label-mono-sm">
+<span class="w-3 h-3 bg-on-surface inline-block shrink-0"></span>
+<span class="text-on-surface font-medium">Invariant C: Non-blocking WASM Tool Verification</span>
+</div>
+</div>
+</div>
+<!-- Right 7 cols: Code Block Implementation -->
+<div class="lg:col-span-7 bg-surface-container-highest p-space-md rounded-none overflow-hidden">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm font-eyebrow-mono text-eyebrow-mono text-secondary">
+<span class="flex items-center gap-2">
+<span class="w-2 h-2 bg-primary inline-block"></span>
+<span>supervisor_runtime.rs</span>
+</span>
+<span class="text-on-surface-variant font-mono">[RUST 1.82 // NO_STD ENCLAVE]</span>
+</div>
+<div class="bg-surface p-space-md font-code-inline text-code-inline text-on-surface overflow-x-auto leading-relaxed">
+<pre><code><span class="text-secondary">// Enforce hard deterministic envelope over speculative agent passes</span>
+<span class="text-primary font-semibold">pub struct</span> AgentExecutionSupervisor&lt;'a&gt; {
+    session_id:     [u8; 16],
+    allocated_fuel: AtomicU64,
+    token_budget:   u32,
+    memory_manager: &amp;'a <span class="text-on-surface font-medium">KvCacheTierManager</span>,
+}
+
+<span class="text-primary font-semibold">impl</span>&lt;'a&gt; AgentExecutionSupervisor&lt;'a&gt; {
+    <span class="text-primary font-semibold">pub async fn</span> step_with_guardrail(
+        &amp;<span class="text-primary font-semibold">mut</span> self,
+        stream_token: TokenDelta,
+    ) -&gt; Result&lt;SupervisorAction, RuntimePolicyViolation&gt; {
+        <span class="text-secondary">// Check fuel consumption</span>
+        <span class="text-primary font-semibold">if</span> self.allocated_fuel.fetch_sub(stream_token.weight, Ordering::SeqCst) == 0 {
+            self.memory_manager.evict_transient_pages(&amp;self.session_id).<span class="text-primary font-semibold">await</span>;
+            <span class="text-primary font-semibold">return</span> Err(RuntimePolicyViolation::TokenFuelExhausted);
+        }
+
+        <span class="text-secondary">// Tool invocation intercepted via zero-alloc AST parser</span>
+        <span class="text-primary font-semibold">if let</span> Some(tool_intent) = stream_token.as_tool_invocation() {
+            <span class="text-secondary">// Offload GPU KV cache to host NVMe while awaiting DB validation</span>
+            self.memory_manager.stage_kv_to_host(&amp;self.session_id).<span class="text-primary font-semibold">await</span>?;
+            
+            <span class="text-secondary">// Dispatch micro-sandboxed gVisor task</span>
+            <span class="text-primary font-semibold">let</span> outcome = ToolJail::execute_sandboxed(tool_intent).<span class="text-primary font-semibold">await</span>?;
+            <span class="text-primary font-semibold">return</span> Ok(SupervisorAction::ResumeInference(outcome));
+        }
+
+        Ok(SupervisorAction::ForwardToken(stream_token))
+    }
+}</code></pre>
+</div>
+<div class="mt-space-sm flex items-center justify-between text-secondary font-label-mono-sm text-label-mono-sm">
+<span>MEM_FOOTPRINT: &lt; 4.8MB RESIDENT</span>
+<span class="text-primary font-mono font-medium">ZERO HEAP ESCAPES</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 6: Monospace Related Case Studies & Sticky Technical Callout -->
+<section class="w-full bg-surface py-space-xl">
+<div class="max-w-7xl mx-auto px-gutter">
+<!-- Related Teardowns Grid -->
+<div class="mb-space-xl">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary mb-space-md">
+          // ARCHIVAL_INDEX • RELATED_PRODUCTION_TEARDOWNS
+        </div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<a class="p-space-lg bg-surface-container hover:bg-surface-container-high transition-colors group block rounded-none" href="#">
+<div class="flex items-center justify-between mb-space-xs font-eyebrow-mono text-eyebrow-mono text-secondary">
+<span>TEARDOWN #02 • COMPUTE MIGRATION</span>
+<span class="text-primary group-hover:translate-x-1 transition-transform inline-block font-bold">→</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors">
+              HPC to Cloud: Migrating 1,200 Node Slurm Clusters to Bare-Metal Talos Linux
+            </div>
+<p class="font-body-sm text-body-sm text-secondary mt-space-xs">
+              Eradicating 18% MPI orchestration overhead via eBPF-routed container meshes and deterministic NUMA socket pinning.
+            </p>
+</a>
+<a class="p-space-lg bg-surface-container hover:bg-surface-container-high transition-colors group block rounded-none" href="#">
+<div class="flex items-center justify-between mb-space-xs font-eyebrow-mono text-eyebrow-mono text-secondary">
+<span>TEARDOWN #03 • INFERENCE HARDENING</span>
+<span class="text-primary group-hover:translate-x-1 transition-transform inline-block font-bold">→</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface font-semibold group-hover:text-primary transition-colors">
+              Sub-100ms Cold-Starts for 70B MoE Architectures Using Pre-Warmed Shared Memory Segments
+            </div>
+<p class="font-body-sm text-body-sm text-secondary mt-space-xs">
+              Bypassing Linux page-cache thrashing with zero-copy Direct-I/O model weight instantiation on SXM5 interconnects.
+            </p>
+</a>
+</div>
+</div>
+<!-- Sticky Architecture Engagement Callout Box -->
+<div class="bg-surface-container-highest p-space-xl rounded-none flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg">
+<div class="space-y-space-xs max-w-2xl">
+<div class="flex items-center gap-space-xs font-eyebrow-mono text-eyebrow-mono uppercase text-primary">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>CONSULTATIVE_ENGINEERING // RUNTIME_AUDIT</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            Facing Unbounded Latency or GPU VRAM Starvation?
+          </h3>
+<p class="font-body-md text-body-md text-secondary">
+            XNCH Systems provides rigorous 2-week deep architecture interventions for engineering leadership dealing with deterministic runtime anomalies and cluster resource inefficiencies.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-md shrink-0">
+<a class="bg-primary text-on-primary font-label-mono-sm text-label-mono-sm px-space-lg py-3 hover:bg-primary-container transition-colors uppercase tracking-wider text-center" data-path="engage" href="#">
+            Request Architecture Review
+          </a>
+<a class="bg-surface-container text-on-surface font-label-mono-sm text-label-mono-sm px-space-md py-3 hover:bg-surface-container-high transition-colors uppercase tracking-wider text-center" data-path="systems" href="#">
+            Inspect Substrates
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Telemetry Panel -->
+<script>
+    function updateTelemetry(mode) {
+      var statusEl = document.getElementById('telemetryStatus');
+      if (!statusEl) return;
+      
+      if (mode === 'kv') {
+        statusEl.innerHTML = 'STATUS: [NODE_04 &bull; KV_CACHE_TIERING ONLINE &bull; 89% UTILIZATION]';
+        statusEl.className = 'font-eyebrow-mono text-eyebrow-mono text-primary uppercase';
+      } else if (mode === 'runtime') {
+        statusEl.innerHTML = 'STATUS: [NODE_03 &bull; WASM SANDBOX SECURE &bull; ZERO HEAP ESCAPES]';
+        statusEl.className = 'font-eyebrow-mono text-eyebrow-mono text-on-surface font-bold uppercase';
+      } else if (mode === 'network') {
+        statusEl.innerHTML = 'STATUS: [NODE_05 &bull; PCIE GEN5 HOST DRAIN &bull; 4.1ms TRANSFER LATENCY]';
+        statusEl.className = 'font-eyebrow-mono text-eyebrow-mono text-secondary uppercase';
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low border-t border-surface-container-highest mt-margin"><div class="max-w-7xl mx-auto px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter pb-space-xl border-b border-surface-container-highest"><div class="md:col-span-4 flex flex-col justify-between"><div class="space-y-space-sm"><div class="font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface">XNCH SYSTEMS LABS // BENGALURU, IN</div><p class="font-body-sm text-body-sm text-secondary max-w-sm">Ex-Rakuten PRE Platform Reliability &amp; Distributed Systems Engineering Practice. Specializing in deterministic agent runtimes, sub-millisecond control planes, and GPU orchestrators.</p></div><div class="mt-space-lg font-code-inline text-code-inline text-on-surface-variant">LATITUDE: 12.9716° N / LONGITUDE: 77.5946° E</div></div><div class="md:col-span-5"><div class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary mb-space-md">// CAPABILITY_INDEX &amp; SUBSTRATE</div><div class="grid grid-cols-2 gap-space-sm font-label-mono-sm text-label-mono-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="systems" href="#">Control Plane</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="systems" href="#">Cluster Substrate</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="systems" href="#">GPU Scheduling</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="architecture" href="#">Deterministic Agent Runtime</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="engage" href="#">Audits &amp; Hardening</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="perspectives" href="#">Research Monograph</a></div></div><div class="md:col-span-3 flex flex-col justify-between items-start md:items-end"><div class="font-label-mono-sm text-label-mono-sm text-secondary"><span class="text-primary font-semibold">[VER: 2025.04-STATIC-EXPORT]</span></div><div class="mt-space-lg text-left md:text-right"><div class="font-label-mono-sm text-label-mono-sm text-on-surface">© 2025 XNCH SYSTEMS CORP.</div><div class="font-eyebrow-mono text-eyebrow-mono text-secondary uppercase mt-space-xs">STRICT RUNTIME CONSTRAINTS</div></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-eyebrow-mono text-eyebrow-mono text-secondary uppercase"><span>ALL COGNITIVE RUNTIMES CONSTRAINED</span><span>DISPATCHED VIA AUTONOMOUS SUBSTRATE</span></div></div></footer></body></html>

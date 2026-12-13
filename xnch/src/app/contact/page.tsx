@@ -1,19 +1,11 @@
 'use client'
 
 import Link from 'next/link'
+import SiteHeader from '@/components/site/SiteHeader'
+import SiteFooter from '@/components/site/SiteFooter'
 
 import { useState } from 'react'
 import { getSupabaseBrowser } from '@/lib/supabase-browser'
-
-const NAV = [
-  { label: 'Models', href: '/nexi' },
-  { label: 'Architecture', href: '/architecture' },
-  { label: 'Artifacts', href: '/xnch' },
-  { label: 'Notes', href: '/perspectives' },
-  { label: 'About', href: '/about' },
-  { label: 'Projects', href: '/projects' },
-  { label: 'Contact', href: '/contact' },
-]
 
 const CALENDLY_URL = 'https://calendly.com/xnch-systems'
 
@@ -35,7 +27,7 @@ function CustomerForm() {
   const [message, setMessage] = useState('')
   const [status, setStatus] = useState('')
   const [saving, setSaving] = useState(false)
-  const thankYou = status === 'Customer added successfully.'
+  const thankYou = status === 'Message sent successfully.'
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
@@ -52,7 +44,7 @@ function CustomerForm() {
         message: message || null,
       })
       if (error) throw error
-      setStatus('Customer added successfully.')
+      setStatus('Message sent successfully.')
       setEmail('')
       setName('')
       setPhone('')
@@ -81,9 +73,9 @@ function CustomerForm() {
       <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
         <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <p className="eyebrow mb-6">{thankYou ? 'Thank you' : 'Become a customer'}</p>
+            <p className="eyebrow mb-6">{thankYou ? 'Thank you' : 'Start a project'}</p>
             <h2 className="display text-[clamp(2rem,4vw,3rem)]">
-              {thankYou ? 'Message received' : 'Join xnchSystems'}
+              {thankYou ? 'Message received' : 'Tell us what you need'}
             </h2>
             {thankYou ? (
               <>
@@ -107,7 +99,7 @@ function CustomerForm() {
               </>
             ) : (
               <p className="mt-4 max-w-md text-[15px] leading-relaxed text-ink/70">
-                Share your details to be added as a customer. Inquiries are reviewed
+                Share a few details about your stack and what you need. Inquiries are reviewed
                 manually and kept private.
               </p>
             )}
@@ -136,7 +128,7 @@ function CustomerForm() {
                 <textarea required placeholder="Write something..." value={message} onChange={(e) => setMessage(e.target.value)} style={{ width: '100%', minHeight: 120, padding: 8 }} />
               </div>
               <button type="submit" disabled={saving} style={{ padding: 10, cursor: saving ? 'not-allowed' : 'pointer' }}>
-                {saving ? 'Saving…' : 'Add Customer'}
+                {saving ? 'Sending…' : 'Send inquiry'}
               </button>
               {status && (
                 <p style={{ marginTop: 12, color: isError ? '#d84e33' : 'inherit', fontWeight: isError ? 600 : 400 }}>{status}</p>
@@ -153,56 +145,34 @@ function CustomerForm() {
 export default function ContactPage() {
   return (
     <div className="min-h-screen bg-paper text-ink">
-      <header className="border-b border-ink/10">
-        <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-5 md:px-10">
-          <Link href="/" className="flex items-center gap-3">
-            <span className="grid h-7 w-7 place-items-center border border-brand text-brand">
-              <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-            </span>
-            <span className="leading-none">
-              <span className="block font-mono text-[12px] uppercase tracking-[0.2em]">xnchsystems</span>
-              <span className="block font-mono text-[9px] uppercase tracking-[0.14em] text-ink/45">
-                governed autonomy
-              </span>
-            </span>
-          </Link>
-
-          <nav className="hidden items-center gap-8 md:flex">
-            {NAV.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink/60 transition-colors hover:text-brand"
-              >
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-
-          <Link href="/early-circle" className="btn-brand">
-            Request access
-          </Link>
-        </div>
-      </header>
+      <SiteHeader />
 
       <main>
         <section className="border-b border-ink/10">
           <div className="mx-auto max-w-[1400px] px-6 py-20 md:px-10 md:py-28">
             <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr]">
               <div>
-                <p className="eyebrow mb-8">Pavan Kalle</p>
+                <p className="eyebrow mb-8">Contact</p>
                 <h1 className="display text-[clamp(2.75rem,7vw,5.5rem)]">
                   Contact
                 </h1>
                 <p className="mt-8 max-w-xl text-[17px] leading-relaxed text-ink/70">
-                  Open to infrastructure and platform reliability conversations. xnchSystems work
-                  is public; other inquiries by email.
+                  Tell us about the system you are building. We take on a small number of
+                  engagements at a time - audits, platform builds, and reliability retainers.
                 </p>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  <Link href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn-brand">
+                    Book a discovery call
+                  </Link>
+                  <a href="mailto:hello@x-nch.com" className="btn-ghost">
+                    hello@x-nch.com
+                  </a>
+                </div>
               </div>
               <div className="self-start">
                 <p className="max-w-md text-[15px] leading-relaxed text-ink/70">
-                  I&#39;m available for discussions on DevOps, platform reliability, AI
-                  infrastructure, and container orchestration.
+                  Use the form below or email directly. Inquiries are reviewed manually and
+                  answered within two business days.
                 </p>
               </div>
             </div>
@@ -269,33 +239,7 @@ export default function ContactPage() {
         </section>
       </main>
 
-      <footer className="bg-ink text-paper">
-        <div className="mx-auto flex max-w-[1400px] flex-col gap-6 px-6 py-10 md:flex-row md:items-center md:justify-between md:px-10">
-          <div className="flex items-center gap-3">
-            <span className="grid h-6 w-6 place-items-center border border-brand">
-              <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-            </span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-paper/70">
-              xnchsystems · governed autonomy
-            </span>
-          </div>
-          <div className="flex flex-wrap gap-6 font-mono text-[10px] uppercase tracking-[0.14em] text-paper/45">
-            <Link href="/perspectives" className="transition-colors hover:text-brand">
-              Notes
-            </Link>
-            <Link href="/architecture" className="transition-colors hover:text-brand">
-              Architecture
-            </Link>
-            <Link href="/terms" className="transition-colors hover:text-brand">
-              Terms
-            </Link>
-            <Link href="/privacy" className="transition-colors hover:text-brand">
-              Privacy
-            </Link>
-            <span>© 2026 XNCH</span>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   )
 }

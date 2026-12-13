@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"outline-variant":"#e1bfb8","tertiary":"#5f5c55","on-error":"#ffffff","surface-container-highest":"#e5e2dc","secondary":"#5f5e5e","surface-container-lowest":"#ffffff","error-container":"#ffdad6","on-background":"#1c1c18","primary-fixed-dim":"#ffb4a5","background":"#fcf9f3","primary-container":"#cd462c","on-primary-container":"#fffbff","secondary-container":"#e2dfde","surface-container-high":"#ebe8e2","inverse-on-surface":"#f3f0ea","primary-fixed":"#ffdad3","surface":"#fcf9f3","on-secondary-fixed":"#1c1b1b","surface-container-low":"#f6f3ed","surface-tint":"#ae3018","inverse-primary":"#ffb4a5","on-primary-fixed":"#3e0500","on-tertiary-container":"#fffbff","on-secondary-fixed-variant":"#474746","tertiary-fixed-dim":"#cbc6be","secondary-fixed":"#e5e2e1","on-primary":"#ffffff","tertiary-fixed":"#e7e2da","on-error-container":"#93000a","surface-variant":"#e5e2dc","on-surface":"#1c1c18","on-surface-variant":"#59413c","outline":"#8d716b","on-tertiary-fixed-variant":"#494641","on-secondary-container":"#636262","on-primary-fixed-variant":"#8c1702","error":"#ba1a1a","on-tertiary":"#ffffff","on-tertiary-fixed":"#1d1b17","secondary-fixed-dim":"#c8c6c5","primary":"#ab2e16","on-secondary":"#ffffff","surface-container":"#f0eee8","surface-bright":"#fcf9f3","surface-dim":"#dcdad4","inverse-surface":"#31312d","tertiary-container":"#78746d"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-lg":"1.5rem","gutter":"1.5rem","margin":"3rem","space-sm":"0.5rem","margin-mobile":"1.25rem","gutter-mobile":"1rem","space-xs":"0.25rem","space-md":"1rem","space-xl":"2.5rem"},fontFamily:{"label-mono-lg":["JetBrains Mono"],"headline-lg-mobile":["Geist"],"body-lg":["Geist"],"headline-xl-mobile":["Geist"],"eyebrow-mono":["JetBrains Mono"],"body-md":["Geist"],"body-sm":["Geist"],"headline-lg":["Geist"],"headline-md":["Geist"],"label-mono-sm":["JetBrains Mono"],"headline-xl":["Geist"],"headline-sm":["Geist"],"code-inline":["JetBrains Mono"]},fontSize:{"label-mono-lg":["14px",{lineHeight:"20px",letterSpacing:"-0.01em",fontWeight:"500"}],"headline-lg-mobile":["26px",{lineHeight:"32px",letterSpacing:"-0.02em",fontWeight:"600"}],"body-lg":["17px",{lineHeight:"27px",letterSpacing:"-0.005em",fontWeight:"400"}],"headline-xl-mobile":["32px",{lineHeight:"38px",letterSpacing:"-0.025em",fontWeight:"600"}],"eyebrow-mono":["11px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"600"}],"body-md":["15px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"400"}],"body-sm":["13px",{lineHeight:"20px",letterSpacing:"0em",fontWeight:"400"}],"headline-lg":["36px",{lineHeight:"42px",letterSpacing:"-0.025em",fontWeight:"600"}],"headline-md":["24px",{lineHeight:"30px",letterSpacing:"-0.02em",fontWeight:"500"}],"label-mono-sm":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"500"}],"headline-xl":["48px",{lineHeight:"54px",letterSpacing:"-0.03em",fontWeight:"600"}],"headline-sm":["19px",{lineHeight:"26px",letterSpacing:"-0.015em",fontWeight:"500"}],"code-inline":["13px",{lineHeight:"18px",letterSpacing:"0em",fontWeight:"400"}]}}}};</script></head><body class="bg-background text-on-surface font-body-md text-body-md"><header class="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-surface-container-highest"><div class="h-16 max-w-7xl mx-auto px-gutter flex items-center justify-between"><div class="flex items-center gap-space-md"><a class="flex items-baseline gap-space-xs font-label-mono-lg text-label-mono-lg text-on-surface tracking-tight" data-path="systems" href="#"><span class="font-semibold">xnch</span><span class="text-on-surface-variant font-normal">[systems]</span></a><div class="hidden sm:flex items-center gap-space-xs px-space-xs py-0.5 border border-surface-container-highest bg-surface-container-low"><span class="w-1.5 h-1.5 bg-primary"></span><span class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">SYS_STATUS: NOMINAL</span></div></div><nav class="hidden md:flex items-center gap-space-lg h-full" data-active-classes="text-on-surface border-b border-primary font-medium"><a class="h-full flex items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="systems" href="#">01 SYSTEMS</a><a class="h-full flex items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="architecture" href="#">02 ARCHITECTURE</a><a class="h-full flex items-center font-label-mono-sm text-label-mono-sm text-on-surface-variant hover:text-on-surface transition-colors" data-path="perspectives" href="#">03 PERSPECTIVES</a><a aria-current="page" class="h-full flex items-center transition-colors text-on-surface border-b border-primary font-medium" data-path="engage" href="#">04 ENGAGE</a></nav><div class="flex items-center gap-space-md"><a class="bg-primary text-on-primary font-label-mono-sm text-label-mono-sm px-space-md py-2 hover:bg-primary-container transition-colors uppercase tracking-wider" data-path="engage" href="#">Architecture Consultation</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background min-h-screen"><div class="flex flex-col w-full">
+<!-- SECTION 1: HEADER & CONTEXT MATRIX -->
+<section class="w-full bg-surface py-space-xl px-gutter">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Monospaced Breadcrumb / Status Overline -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm bg-surface-container-low p-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 bg-primary"></span>
+<span class="font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface tracking-wider">COMMERCIAL ENGAGEMENT MODEL // 2025.Q2</span>
+</div>
+<div class="flex items-center gap-space-md font-label-mono-sm text-label-mono-sm text-secondary">
+<span>SPEC: XNCH-ENGAGE-REV4</span>
+<span class="hidden sm:inline text-tertiary">|</span>
+<span class="hidden sm:inline">CAPACITY_STATUS: <strong class="text-on-surface">2 SLOTS AVAILABLE</strong></span>
+</div>
+</div>
+<!-- Main Headline & Subtext -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+            Calibrated Engagements for Production AI Infrastructure
+          </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-3xl">
+            No speculative hourly billing. Fixed-scope architectural audits, turnkey platform setups, and dedicated retainer partnerships built on operational SLA guarantees.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-xs bg-surface-container-high p-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-tertiary">// SUBSTRATE GUARANTEE</div>
+<div class="font-label-mono-sm text-label-mono-sm text-on-surface">
+            Deterministic runtimes. Sub-25ms inference latency envelopes. Sovereign data containment.
+          </div>
+<div class="flex items-center gap-space-xs text-primary font-label-mono-sm text-label-mono-sm mt-space-xs">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Zero SaaS markup. Pure bare-metal engineering.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: 3-PHASE SEQUENTIAL ENGAGEMENT PIPELINE -->
+<section class="w-full bg-surface-container-low py-space-xl px-gutter">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Phase Indicator Progress Strip -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface p-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">
+          // PIPELINE DIRECTIVE: EXECUTE IN LINEAR SUCCESSION (01 -&gt; 02 -&gt; 03)
+        </div>
+<div class="flex items-center gap-space-md font-label-mono-sm text-label-mono-sm">
+<span class="text-on-surface font-semibold">STAGE GATE: PRE-REQUISITE CLEARANCE</span>
+<span class="text-tertiary">|</span>
+<span class="text-secondary">CURRENCY PARITY: INR [₹] / USD [$]</span>
+</div>
+</div>
+<!-- 3 Columns Pipeline Cards -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter items-stretch">
+<!-- PHASE 01 -->
+<div class="flex flex-col justify-between bg-surface p-space-lg relative group">
+<div class="flex flex-col gap-space-md">
+<!-- Header Tag -->
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm text-on-surface font-semibold uppercase">
+                PHASE 01 — TARGETED DIAGNOSTIC
+              </span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-secondary uppercase">3-5 DAYS</span>
+</div>
+<!-- Pricing -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹25,000</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">/ $300 USD</span>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-tertiary">One-time flat diagnostic fee</div>
+</div>
+<!-- Description -->
+<p class="font-body-md text-body-md text-secondary">
+              Comprehensive 25-page Architecture &amp; Reliability Monograph. Deep inspection of GPU utilization, inference bottlenecks, K8s cluster waste, prompt injection vulnerability, and deterministic failure paths.
+            </p>
+<!-- Scope Checklist -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface mb-space-xs">// AUDIT VECTOR SCAN:</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_box</span>
+<span>Infrastructure topology &amp; network egress analysis</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_box</span>
+<span>Cold-start latency profiling (CUDA / vLLM warm paths)</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_box</span>
+<span>Token burn optimization &amp; context window caching</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">check_box</span>
+<span>Security perimeter &amp; prompt isolation verification</span>
+</div>
+</div>
+<!-- Mini Graphic: Diagnostic Telemetry Spark -->
+<div class="bg-surface-container-high p-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center font-eyebrow-mono text-eyebrow-mono text-secondary">
+<span>GPU UTILIZATION EFFICIENCY AUDIT</span>
+<span class="text-primary font-semibold">EST. LEAKAGE: 34%</span>
+</div>
+<div class="w-full bg-surface-container h-2 relative overflow-hidden">
+<div class="bg-primary h-full w-[66%]"></div>
+</div>
+<div class="flex justify-between font-label-mono-sm text-label-mono-sm text-tertiary">
+<span>ACTIVE COMPUTE: 66%</span>
+<span>IDLE WASTE: 34%</span>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="mt-space-lg flex flex-col gap-space-xs">
+<a class="w-full text-center bg-surface-container-highest text-on-surface font-label-mono-sm text-label-mono-sm py-space-sm uppercase font-semibold hover:bg-surface-container-high transition-colors" href="#">
+              Book Architecture Audit →
+            </a>
+<span class="font-eyebrow-mono text-eyebrow-mono text-secondary text-center uppercase">DELIVERY GUARANTEE: T+5 WORK DAYS</span>
+</div>
+</div>
+<!-- PHASE 02 (RECOMMENDED / ACCENTED) -->
+<div class="flex flex-col justify-between bg-surface-container-lowest p-space-lg relative shadow-md">
+<!-- Top Accent Band -->
+<div class="absolute top-0 left-0 right-0 h-1.5 bg-primary"></div>
+<div class="flex flex-col gap-space-md">
+<!-- Header Tag -->
+<div class="flex items-center justify-between">
+<span class="bg-primary text-on-primary px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm font-semibold uppercase tracking-wider">
+                PHASE 02 — TURNKEY SUBSTRATE
+              </span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-primary font-semibold uppercase">2-3 WEEKS</span>
+</div>
+<!-- Pricing -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹1,50,000</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">/ $1,800 USD</span>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-primary font-semibold">MILESTONE FOUNDATION // RECOMMENDED</div>
+</div>
+<!-- Description -->
+<p class="font-body-md text-body-md text-secondary">
+              Production-ready sovereign AI cluster setup. Hardened Kubernetes deployment, vLLM / TensorRT-LLM serving pipelines, distributed Redis/Postgres vector state, and custom agent control planes with failover policies.
+            </p>
+<!-- Scope Checklist -->
+<div class="flex flex-col gap-space-xs bg-surface-container-high p-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface mb-space-xs">// SUBSTRATE BLUEPRINT:</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified</span>
+<span>Multi-cloud or bare-metal GPU provisioning (H100/A100/L40S)</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified</span>
+<span>vLLM + TensorRT-LLM distributed serving cluster</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified</span>
+<span>Prometheus, Grafana &amp; DCGM hardware telemetry stack</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified</span>
+<span>Deterministic agent control loops + self-healing failover</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">verified</span>
+<span>CI/CD weights deployment &amp; comprehensive runbook specs</span>
+</div>
+</div>
+<!-- Architecture Diagram Micro-Widget -->
+<div class="bg-surface-container p-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center font-eyebrow-mono text-eyebrow-mono text-on-surface">
+<span>TOPOLOGY TOPOLOGY SPECIFICATION</span>
+<span class="bg-primary text-on-primary px-1 text-[10px]">HA ACTIVE</span>
+</div>
+<div class="grid grid-cols-3 gap-1 text-center font-label-mono-sm text-label-mono-sm">
+<div class="bg-surface p-1 text-[11px] text-on-surface">K8s Core</div>
+<div class="bg-surface p-1 text-[11px] text-on-surface">vLLM Mesh</div>
+<div class="bg-surface p-1 text-[11px] text-on-surface">Vector DB</div>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="mt-space-lg flex flex-col gap-space-xs">
+<a class="w-full text-center bg-primary text-on-primary font-label-mono-sm text-label-mono-sm py-space-sm uppercase font-semibold hover:bg-primary-container transition-colors tracking-wider" href="#">
+              Schedule Scope Discussion →
+            </a>
+<span class="font-eyebrow-mono text-eyebrow-mono text-primary text-center uppercase font-semibold">TURNKEY SLA HANDOVER INCLUDED</span>
+</div>
+</div>
+<!-- PHASE 03 -->
+<div class="flex flex-col justify-between bg-surface p-space-lg relative group">
+<div class="flex flex-col gap-space-md">
+<!-- Header Tag -->
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm text-on-surface font-semibold uppercase">
+                PHASE 03 — EMBEDDED RELIABILITY
+              </span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-secondary uppercase">MONTHLY RETAINER</span>
+</div>
+<!-- Pricing -->
+<div class="flex flex-col gap-0.5">
+<div class="flex items-baseline gap-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface">₹1,50,000</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">/mo ($1,800/mo)</span>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">Quarterly or 6-month minimum commitment</div>
+</div>
+<!-- Description -->
+<p class="font-body-md text-body-md text-secondary">
+              Embedded Staff Reliability Engineer. Ongoing cluster management, 99.9% uptime SLA on inference control planes, model fine-tuning orchestration, continuous eval framework maintenance, and emergency incident response.
+            </p>
+<!-- Scope Checklist -->
+<div class="flex flex-col gap-space-xs bg-surface-container-low p-space-md">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface mb-space-xs">// EMBEDDED CAPACITY SLA:</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">schedule</span>
+<span>Sub-15m emergency pager response (24/7/365 critical coverage)</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">schedule</span>
+<span>Continuous LoRA fine-tuning orchestration &amp; weights versioning</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">schedule</span>
+<span>Automated regression testing &amp; hallucination eval suites</span>
+</div>
+<div class="flex items-start gap-space-xs font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px] shrink-0 mt-0.5">schedule</span>
+<span>Weekly architecture sync &amp; cluster resource forecasting</span>
+</div>
+</div>
+<!-- Capacity Constraints Notice -->
+<div class="bg-surface-container-high p-space-sm flex flex-col gap-space-xs">
+<div class="flex justify-between items-center font-eyebrow-mono text-eyebrow-mono text-on-surface">
+<span>CONCURRENT WORKLOAD CAP</span>
+<span class="text-primary font-bold">1 / 3 OCCUPIED</span>
+</div>
+<div class="flex gap-1">
+<span class="w-1/3 h-2 bg-primary"></span>
+<span class="w-1/3 h-2 bg-surface-container-highest"></span>
+<span class="w-1/3 h-2 bg-surface-container-highest"></span>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-secondary">
+                Capped strictly at 3 engineering alliances to maintain staff-level focus.
+              </div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="mt-space-lg flex flex-col gap-space-xs">
+<a class="w-full text-center bg-surface-container-highest text-on-surface font-label-mono-sm text-label-mono-sm py-space-sm uppercase font-semibold hover:bg-surface-container-high transition-colors" href="#">
+              Apply for Retainer Slot →
+            </a>
+<span class="font-eyebrow-mono text-eyebrow-mono text-secondary text-center uppercase">SUBJECT TO ARCHITECT APPROVAL</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: EXPLICIT SCOPE INVARIANTS (WHAT WE DO VS WHAT WE REFUSE) -->
+<section class="w-full bg-surface py-space-xl px-gutter">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Section Title & Narrative -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-sm font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">
+<span class="w-1.5 h-1.5 bg-primary"></span>
+<span>DISCIPLINE BOUNDARIES // SCOPE INVARIANTS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+          Engineering Invariants: What We Build vs. What We Quarantined
+        </h2>
+<p class="font-body-md text-body-md text-secondary max-w-2xl">
+          High-performance distributed systems require radical specialization. We do not dilute our team across marketing tasks or shallow wrapper development.
+        </p>
+</div>
+<!-- Scope Table -->
+<div class="w-full overflow-x-auto bg-surface-container-low p-space-md">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high">
+<th class="p-space-sm font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface w-1/4">SYSTEM DOMAIN</th>
+<th class="p-space-sm font-eyebrow-mono text-eyebrow-mono uppercase text-primary w-3/8">AUTHORIZED ENGINEERING (IN-SCOPE)</th>
+<th class="p-space-sm font-eyebrow-mono text-eyebrow-mono uppercase text-secondary w-3/8">REJECTED / QUARANTINED (OUT-OF-SCOPE)</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest font-body-sm text-body-sm">
+<tr class="hover:bg-surface transition-colors">
+<td class="p-space-sm font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">GPU ORCHESTRATION</td>
+<td class="p-space-sm text-on-surface">
+                Bare-metal GPU scheduling, multi-instance GPU partitioning (MIG), vLLM / TensorRT-LLM cluster orchestration, CUDA stream concurrency tuning.
+              </td>
+<td class="p-space-sm text-secondary bg-surface-container/50">
+                Third-party unoptimized API reselling, consumer desktop cloud gaming rigs, unmonitored serverless functions without GPU warm-pools.
+              </td>
+</tr>
+<tr class="hover:bg-surface transition-colors">
+<td class="p-space-sm font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">AGENT ARCHITECTURE</td>
+<td class="p-space-sm text-on-surface">
+                Deterministic agent loops, finite state machines (FSM), strict validation checkpoints, LangGraph / custom Rust runtime failover circuits.
+              </td>
+<td class="p-space-sm text-secondary bg-surface-container/50">
+                Unbounded probabilistic loops, "hallucinate-until-correct" agents, superficial chatbot skins without stateful persistence or guardrails.
+              </td>
+</tr>
+<tr class="hover:bg-surface transition-colors">
+<td class="p-space-sm font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">STORAGE &amp; RETRIEVAL</td>
+<td class="p-space-sm text-on-surface">
+                Distributed vector databases (Qdrant, pgvector), hybrid BM25 + dense retrieval cascades, Redis memory tiers, cold storage snapshotting.
+              </td>
+<td class="p-space-sm text-secondary bg-surface-container/50">
+                Naive in-memory document parsing, unindexed CSV lookup hacks, generic relational database overloading for unstructured video/audio blobs.
+              </td>
+</tr>
+<tr class="hover:bg-surface transition-colors">
+<td class="p-space-sm font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">GENERAL DEVELOPMENT</td>
+<td class="p-space-sm text-on-surface">
+                High-throughput gRPC microservices, secure internal API gateways, Kubernetes operators, automated observability instrumentation.
+              </td>
+<td class="p-space-sm text-secondary bg-surface-container/50">
+                WordPress setups, generic marketing sites, social media lead gen funnels, superficial prompt tweaking without systemic telemetry.
+              </td>
+</tr>
+<tr class="hover:bg-surface transition-colors">
+<td class="p-space-sm font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">DATA SOVEREIGNTY</td>
+<td class="p-space-sm text-on-surface">
+                Air-gapped enterprise deployments, zero-data-retention model endpoints, role-based egress filtering, PCI/HIPAA isolation architecture.
+              </td>
+<td class="p-space-sm text-secondary bg-surface-container/50">
+                Public consumer API passthroughs without masking, unencrypted model weights over public HTTP, third-party log shipping of PII.
+              </td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- SECTION 4: CLIENT ENGAGEMENT PROCESS FLOW -->
+<section class="w-full bg-surface-container-low py-space-xl px-gutter">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Flow Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">
+            // PROTOCOL SEQUENCING // STEP 01 TO 04
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">
+            The Deterministic Onboarding Protocol
+          </h2>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-secondary">
+          ESTIMATED TIME TO DEPLOYED CODE: <strong>14 CALENDAR DAYS</strong>
+</div>
+</div>
+<!-- Process Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- STEP 1 -->
+<div class="flex flex-col justify-between bg-surface p-space-md gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary font-bold">01</span>
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm text-on-surface uppercase">T+0 HOURS</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface">NDA &amp; Scope Intake</div>
+<p class="font-body-sm text-body-sm text-secondary">
+              Mutual NDA execution via clean digital signature. Zero bureaucracy. We issue a cryptographic intake key for your engineering leads.
+            </p>
+<!-- Interactive Terminal Prompt -->
+<div class="bg-surface-container-highest p-space-xs font-code-inline text-code-inline text-on-surface-variant flex items-center justify-between select-all cursor-pointer hover:bg-surface-variant" onclick="navigator.clipboard.writeText('curl -sL https://xnch.systems/intake.sh | bash'); this.querySelector('.copy-notify').innerText='COPIED'; setTimeout(() =&gt; this.querySelector('.copy-notify').innerText='CLI', 2000);">
+<span class="truncate">$ curl -sL xnch.io/init | bash</span>
+<span class="copy-notify font-eyebrow-mono text-eyebrow-mono text-primary uppercase shrink-0">CLI</span>
+</div>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono text-tertiary uppercase">PHASE GATE: MUTUAL SIGNATURE</div>
+</div>
+<!-- STEP 2 -->
+<div class="flex flex-col justify-between bg-surface p-space-md gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary font-bold">02</span>
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm text-on-surface uppercase">T+48 HOURS</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface">Diagnostic Review</div>
+<p class="font-body-sm text-body-sm text-secondary">
+              Read-only inspection of Kubernetes clusters, vector stores, and GPU utilization metrics. Zero operational disruption to your live production users.
+            </p>
+<div class="bg-surface-container-high p-space-xs font-label-mono-sm text-label-mono-sm text-secondary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">visibility</span>
+<span>IAM Read-Only Audit Scope</span>
+</div>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono text-tertiary uppercase">PHASE GATE: METRIC EXFILTRATION</div>
+</div>
+<!-- STEP 3 -->
+<div class="flex flex-col justify-between bg-surface p-space-md gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary font-bold">03</span>
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm text-on-surface uppercase">T+5 DAYS</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface">Architecture RFC</div>
+<p class="font-body-sm text-body-sm text-secondary">
+              Delivery of a comprehensive Request For Comments (RFC) document detailing node bottlenecks, latency improvements, and concrete code patches.
+            </p>
+<div class="bg-surface-container-high p-space-xs font-label-mono-sm text-label-mono-sm text-secondary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">description</span>
+<span>25-Page Technical Spec</span>
+</div>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono text-tertiary uppercase">PHASE GATE: EXEC SIGN-OFF</div>
+</div>
+<!-- STEP 4 -->
+<div class="flex flex-col justify-between bg-surface p-space-md gap-space-md">
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-md text-headline-md text-primary font-bold">04</span>
+<span class="bg-surface-container-high px-space-xs py-0.5 font-label-mono-sm text-label-mono-sm text-on-surface uppercase">T+14 DAYS</span>
+</div>
+<div class="font-headline-sm text-headline-sm text-on-surface">Staged Rollout</div>
+<p class="font-body-sm text-body-sm text-secondary">
+              Infrastructure provisioning via Terraform/Ansible, blue-green runtime migration, automated load generation, and real-time observability telemetry handover.
+            </p>
+<div class="bg-surface-container-high p-space-xs font-label-mono-sm text-label-mono-sm text-secondary flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">rocket_launch</span>
+<span>Blue/Green Zero Downtime</span>
+</div>
+</div>
+<div class="font-eyebrow-mono text-eyebrow-mono text-tertiary uppercase">PHASE GATE: PRODUCTION LOCK-IN</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: SYSTEM INFRASTRUCTURE AUDIT DIRECTORY & SPEC INVOCATION -->
+<section class="w-full bg-surface py-space-xl px-gutter">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<!-- Diagnostic Terminal Component & Interactive SLA Calculator -->
+<div class="bg-surface-container p-space-lg flex flex-col gap-space-lg">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 bg-primary"></span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Engagement Scoping Engine &amp; SLA Estimator</span>
+</div>
+<span class="font-eyebrow-mono text-eyebrow-mono text-secondary uppercase">SYS_RUNTIME: DETERMINISTIC_EVAL</span>
+</div>
+<!-- Dynamic Controls -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Control 1 -->
+<div class="flex flex-col gap-space-xs bg-surface p-space-md">
+<label class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">CURRENT CLUSTER WORKLOAD</label>
+<select class="bg-surface-container-low text-on-surface font-label-mono-sm text-label-mono-sm p-space-xs focus:outline-none focus:bg-surface-container-high" id="workloadSelect" onchange="updateEstimator()">
+<option value="1">Sub-10 GPUs (Early Inference / PoC)</option>
+<option selected="" value="2">10 - 64 GPUs (Growth Production Mesh)</option>
+<option value="3">64+ GPUs (Large Sovereign Cluster)</option>
+</select>
+</div>
+<!-- Control 2 -->
+<div class="flex flex-col gap-space-xs bg-surface p-space-md">
+<label class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">PRIMARY BOTTLENECK VECTOR</label>
+<select class="bg-surface-container-low text-on-surface font-label-mono-sm text-label-mono-sm p-space-xs focus:outline-none focus:bg-surface-container-high" id="bottleneckSelect" onchange="updateEstimator()">
+<option selected="" value="latency">Inference TTFT &gt; 120ms (vLLM Tuning)</option>
+<option value="cost">GPU Cloud Over-Spend (35%+ Waste)</option>
+<option value="failover">Agent Loop Non-Determinism &amp; Crashes</option>
+</select>
+</div>
+<!-- Control 3 -->
+<div class="flex flex-col gap-space-xs bg-surface p-space-md">
+<label class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary">DESIRED SLA HORIZON</label>
+<select class="bg-surface-container-low text-on-surface font-label-mono-sm text-label-mono-sm p-space-xs focus:outline-none focus:bg-surface-container-high" id="slaSelect" onchange="updateEstimator()">
+<option value="audit">Phase 01 Diagnostic (Immediate Action Plan)</option>
+<option selected="" value="turnkey">Phase 02 Turnkey Platform (2-3 Weeks)</option>
+<option value="partner">Phase 03 Embedded Partnership (Staff SRE)</option>
+</select>
+</div>
+</div>
+<!-- Calculated Summary Box -->
+<div class="bg-surface-container-lowest p-space-md flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="font-eyebrow-mono text-eyebrow-mono uppercase text-primary font-semibold">// ESTIMATED TIME TO IMPACT</div>
+<div class="font-headline-md text-headline-md text-on-surface" id="outputHeadline">
+              Targeted Substrate: 2 Weeks to 4x Throughput Multiplier
+            </div>
+<div class="font-body-sm text-body-sm text-secondary" id="outputSubtext">
+              Phase 02 Deployment: TensorRT-LLM containerization, custom routing layer, and Prometheus telemetry.
+            </div>
+</div>
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm shrink-0">
+<div class="flex flex-col text-right">
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold" id="outputPrice">₹1,50,000 / $1,800</span>
+<span class="font-eyebrow-mono text-eyebrow-mono text-secondary uppercase">FIXED ENGAGEMENT CAP</span>
+</div>
+<a class="bg-primary text-on-primary font-label-mono-sm text-label-mono-sm px-space-md py-space-sm uppercase font-semibold text-center hover:bg-primary-container transition-colors" href="#">
+              Initiate Intake Protocol
+            </a>
+</div>
+</div>
+</div>
+<!-- FAQ Accordion / Quick Verification Details -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg">
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-md">
+<div class="flex items-center gap-space-xs font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span>How do you handle production access &amp; confidential weights?</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            All code inspections and cluster audits are executed via strict, zero-data-retention bastion jump hosts or read-only IAM access tokens configured by your security team. We never pull proprietary weights outside your VPC perimeter.
+          </p>
+</div>
+<div class="flex flex-col gap-space-sm bg-surface-container-low p-space-md">
+<div class="flex items-center gap-space-xs font-label-mono-sm text-label-mono-sm text-on-surface font-semibold">
+<span class="material-symbols-outlined text-primary text-[18px]">timer</span>
+<span>What happens if the Phase 01 Diagnostic uncovers zero issues?</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+            If our comprehensive scan identifies zero bottlenecks in your cluster scheduling, KV cache utilization, or agent control loop architecture, we refund the audit fee entirely. In 100% of past audits, we have identified minimum 25% compute waste.
+          </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive JavaScript for Calculator -->
+<script>
+    function updateEstimator() {
+      const workload = document.getElementById('workloadSelect').value;
+      const bottleneck = document.getElementById('bottleneckSelect').value;
+      const sla = document.getElementById('slaSelect').value;
+
+      const headlineEl = document.getElementById('outputHeadline');
+      const subtextEl = document.getElementById('outputSubtext');
+      const priceEl = document.getElementById('outputPrice');
+
+      if (sla === 'audit') {
+        headlineEl.innerText = "Phase 01 Diagnostic: 5 Business Days to Exhaustive Audit";
+        subtextEl.innerText = "Exhaustive Monograph uncovering inference bottlenecks, token caching failures, and container waste.";
+        priceEl.innerText = "₹25,000 / $300";
+      } else if (sla === 'turnkey') {
+        headlineEl.innerText = "Phase 02 Turnkey Substrate: 2-3 Weeks to Hardened Deployment";
+        subtextEl.innerText = "Full cluster deployment with vLLM / TensorRT-LLM pipelines, Redis vector mesh, and zero-downtime failover.";
+        priceEl.innerText = "₹1,50,000 / $1,800";
+      } else {
+        headlineEl.innerText = "Phase 03 Embedded Partnership: Continuous Reliability & SLA";
+        subtextEl.innerText = "Dedicated Staff Reliability Engineer embedded in your team. 99.9% uptime SLA and 15-minute pager response.";
+        priceEl.innerText = "₹1,50,000/mo ($1,800/mo)";
+      }
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low border-t border-surface-container-highest mt-margin"><div class="max-w-7xl mx-auto px-gutter py-space-xl"><div class="grid grid-cols-1 md:grid-cols-12 gap-gutter pb-space-xl border-b border-surface-container-highest"><div class="md:col-span-4 flex flex-col justify-between"><div class="space-y-space-sm"><div class="font-eyebrow-mono text-eyebrow-mono uppercase text-on-surface">XNCH SYSTEMS LABS // BENGALURU, IN</div><p class="font-body-sm text-body-sm text-secondary max-w-sm">Ex-Rakuten PRE Platform Reliability &amp; Distributed Systems Engineering Practice. Specializing in deterministic agent runtimes, sub-millisecond control planes, and GPU orchestrators.</p></div><div class="mt-space-lg font-code-inline text-code-inline text-on-surface-variant">LATITUDE: 12.9716° N / LONGITUDE: 77.5946° E</div></div><div class="md:col-span-5"><div class="font-eyebrow-mono text-eyebrow-mono uppercase text-secondary mb-space-md">// CAPABILITY_INDEX &amp; SUBSTRATE</div><div class="grid grid-cols-2 gap-space-sm font-label-mono-sm text-label-mono-sm"><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="systems" href="#">Control Plane</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="systems" href="#">Cluster Substrate</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="systems" href="#">GPU Scheduling</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="architecture" href="#">Deterministic Agent Runtime</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="engage" href="#">Audits &amp; Hardening</a><a class="text-on-surface-variant hover:text-primary transition-colors" data-path="perspectives" href="#">Research Monograph</a></div></div><div class="md:col-span-3 flex flex-col justify-between items-start md:items-end"><div class="font-label-mono-sm text-label-mono-sm text-secondary"><span class="text-primary font-semibold">[VER: 2025.04-STATIC-EXPORT]</span></div><div class="mt-space-lg text-left md:text-right"><div class="font-label-mono-sm text-label-mono-sm text-on-surface">© 2025 XNCH SYSTEMS CORP.</div><div class="font-eyebrow-mono text-eyebrow-mono text-secondary uppercase mt-space-xs">STRICT RUNTIME CONSTRAINTS</div></div></div></div><div class="pt-space-md flex flex-col sm:flex-row items-center justify-between gap-space-sm font-eyebrow-mono text-eyebrow-mono text-secondary uppercase"><span>ALL COGNITIVE RUNTIMES CONSTRAINED</span><span>DISPATCHED VIA AUTONOMOUS SUBSTRATE</span></div></div></footer></body></html>

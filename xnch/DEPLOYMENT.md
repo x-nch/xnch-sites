@@ -41,7 +41,10 @@ vercel --prod
 
 ## Environment Variables
 
-No environment variables required for this static site.
+The contact form writes to Supabase from the browser, so these must be set in Vercel (and in `.env.local` for local development):
+
+- `NEXT_PUBLIC_SUPABASE_URL`
+- `NEXT_PUBLIC_SUPABASE_ANON_KEY`
 
 ## Custom Domain Setup
 
